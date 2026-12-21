@@ -41,31 +41,32 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 .wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 32px}
 .night{background:var(--night);color:var(--on-night)}.night a{color:var(--on-night)}.night a:hover{color:#fff}
 .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sea-ink)}.night .eyebrow{color:var(--sea-lit)}
-.top{position:relative;display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:24px}
+.top{position:relative;display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:24px}
 .menu-btn{display:none;align-items:center;justify-content:center;width:44px;height:44px;border-radius:8px;border:1px solid var(--night-line);background:transparent;color:var(--on-night);cursor:pointer}
 .menu-btn:hover{background:var(--night-2)}
 .menu-btn svg{width:22px;height:22px;display:block}
 .menu-btn .x{display:none}.menu-btn[aria-expanded="true"] .x{display:block}.menu-btn[aria-expanded="true"] .b{display:none}
 .brand{min-height:44px;display:flex;align-items:center;gap:12px;font-size:24px;letter-spacing:-.02em;color:var(--on-night)}.brand img{width:38px;height:38px;display:block}.brand .o{font-weight:400;opacity:.85}.brand b{font-weight:600}
 .nav{display:flex;gap:28px;font-size:15px}.nav a{color:var(--on-night-2);display:inline-flex;align-items:center;min-height:44px}.nav a:hover{color:#fff;text-decoration:none}
-.hero{padding:88px 0 112px}
+.hero{padding:16px 0 28px}
 .hero-in{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
-.display{font-size:clamp(48px,7vw,96px);line-height:1.02;margin:20px 0 24px}
-.lede{font-size:21px;line-height:1.55;color:var(--on-night-2);max-width:56ch}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.display{font-size:clamp(30px,3.6vw,46px);line-height:1.05;margin:8px 0 8px}
+.lede{font-size:18px;line-height:1.55;color:var(--on-night-2);max-width:56ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:11px 22px;border-radius:6px;font-size:15px;font-weight:600;background:var(--sea);color:#fff;border:1px solid transparent}.btn:hover{background:var(--sea-ink);color:#fff;text-decoration:none}
 .btn.ghost{background:transparent;color:var(--on-night);border-color:var(--night-line)}.btn.ghost:hover{background:var(--night-2)}
 .mark{justify-self:start;width:min(100%,340px)}.mark img{width:100%;display:block}
-.section{padding:88px 0}.band{background:var(--paper-2)}
+.section{padding:88px 0}.section.first{padding:20px 0 56px}.section.first .grid{margin-top:14px}.band{background:var(--paper-2)}
 .h2{font-size:clamp(28px,3.2vw,40px);line-height:1.12;margin:14px 0 14px}
 .sub{font-size:18px;color:var(--ink-2);max-width:60ch}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:44px}
-.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px;display:flex;flex-direction:column;gap:12px}
-.card.seed{grid-column:1/-1;background:transparent;border-style:dashed;flex-direction:row;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
-.card .txt{display:flex;flex-direction:column;gap:12px}.card.seed .txt{max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px 6px;display:flex;flex-direction:column;gap:6px}
+.card.gh{border-color:var(--sea);box-shadow:inset 0 0 0 1px var(--sea)}
+.card.seed{background:transparent;border-style:dashed}
+.card .txt{display:flex;flex-direction:column;gap:6px}.card.seed .txt{max-width:60ch}
 .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
-.card h3{font-size:26px;line-height:1.15}.card p{font-size:15px;color:var(--ink-2)}
-.card .foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:8px;font-size:14px;gap:16px}.card .foot a{display:inline-flex;align-items:center;min-height:44px}
+.card h3{font-size:19px;line-height:1.15}.card p{font-size:13.5px;line-height:1.4;color:var(--ink-2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:0;font-size:14px;gap:16px}.card .foot a{display:inline-flex;align-items:center;min-height:40px}
 .card.seed .foot{margin-top:0;padding-top:0}
 .chip{display:inline-flex;align-items:center;gap:8px;padding:4px 11px;border-radius:999px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;border:1px solid var(--line);color:var(--ink-2);background:#fff;white-space:nowrap}
 .chip i{width:7px;height:7px;border-radius:50%;background:var(--ink-3);display:block}
@@ -73,9 +74,9 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 .chip.build i{background:transparent;border:1.5px solid var(--sea)}
 .chip.seed{border-style:dashed}
 .card .head{display:flex;align-items:center;gap:14px}.card .head h3{margin:2px 0 0}
-.card .ic{width:56px;height:56px;border-radius:13px;flex:none;box-shadow:0 0 0 1px var(--line)}
+.card .ic{width:40px;height:40px;border-radius:10px;flex:none;box-shadow:0 0 0 1px var(--line)}
 .card .shot{display:block;width:100%;max-width:210px;height:auto;margin:4px auto 2px;border-radius:12px;border:1px solid var(--line)}
-.card .store{font-family:var(--mono);font-size:12px;color:var(--ink-3)}.card .store a{color:var(--sea-ink);font-weight:500}
+.card .store{font-family:var(--mono);font-size:11px;color:var(--ink-3);margin-top:-6px;padding-bottom:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.card .store a{color:var(--sea-ink);font-weight:500}
 .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:36px}
 .flt{font-family:var(--mono);font-size:13px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer}
 .flt:hover{border-color:var(--sea)}.flt.on{background:var(--ink);border-color:var(--ink);color:#fff}
@@ -96,7 +97,7 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 .foot-band{padding:56px 0 64px}.foot-in{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-start}
 .foot-in p{font-size:14px;color:var(--on-night-2);max-width:56ch}.foot-in p a{display:inline-block;padding:13px 2px;margin:-13px 0}.flinks{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:8px}.flinks a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;color:var(--on-night-2)}.flinks a:hover{color:#fff}.coline{font-size:13px;color:var(--on-night-2);max-width:none;margin-top:18px}.sig{display:inline-grid;grid-template-columns:auto auto;justify-items:start;align-items:baseline;font-size:40px;line-height:1;font-family:var(--sans);color:var(--on-night)}.sig .so{font-weight:400;letter-spacing:-.035em}.sig .sb{font-weight:700;letter-spacing:-.035em}.sig .sr{grid-column:1/-1;justify-self:stretch;height:max(.04em,2px);background:var(--sea-lit);margin:.2em 0 .24em}.sig .sc{grid-column:1/-1;justify-self:center;font-weight:500;font-size:.3em;color:var(--on-night-2);white-space:pre}.foot-in .contact{display:flex;width:max-content;margin-top:16px;align-items:center;min-height:44px;font-size:15px;color:var(--sea-lit)}.foot-in .fb{display:flex;align-items:center;gap:12px;font-size:20px}
 .foot-in .fb img{width:30px;height:30px}.foot-in .big{display:block;width:150px;height:150px;margin-bottom:22px}
-@media (max-width:860px){.hero-in,.split{grid-template-columns:minmax(0,1fr);gap:40px}.mark{justify-self:start;width:200px}.wrap{padding:0 20px}.section{padding:64px 0}.list li{grid-template-columns:1fr auto;gap:6px 12px}.list .n,.list span.d{grid-column:1/-1}.log li{grid-template-columns:1fr;gap:4px}.menu-btn{display:inline-flex}.nav{display:none;position:absolute;left:-20px;right:-20px;top:100%;z-index:10;flex-direction:column;gap:0;padding:8px 20px 20px;background:var(--night);border-top:1px solid var(--night-line);border-bottom:1px solid var(--night-line)}.nav.open{display:flex}.nav a{font-size:18px;border-bottom:1px solid var(--night-line)}.nav a:last-child{border-bottom:0}.hero{padding:48px 0 64px}}
+@media (max-width:860px){.hero-in,.split{grid-template-columns:minmax(0,1fr);gap:40px}.mark{justify-self:start;width:200px}.wrap{padding:0 20px}.section{padding:64px 0}.list li{grid-template-columns:1fr auto;gap:6px 12px}.list .n,.list span.d{grid-column:1/-1}.log li{grid-template-columns:1fr;gap:4px}.menu-btn{display:inline-flex}.nav{display:none;position:absolute;left:-20px;right:-20px;top:100%;z-index:10;flex-direction:column;gap:0;padding:8px 20px 20px;background:var(--night);border-top:1px solid var(--night-line);border-bottom:1px solid var(--night-line)}.nav.open{display:flex}.nav a{font-size:18px;border-bottom:1px solid var(--night-line)}.nav a:last-child{border-bottom:0}.hero{padding:20px 0 32px}.section.first{padding:20px 0 48px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -106,38 +107,37 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 <div class="top">
 <a class="brand" href="#top"><img src="/openbvs-sea.svg" alt="openbvs seahorse mark" width="38" height="38"><span><span class="o">open</span><b>bvs</b></span></a>
 <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-<nav class="nav" id="nav" aria-label="Sections"><a href="#featured">Featured</a><a href="#programs">Programs</a><a href="#log">Log</a><a href="#about">About</a></nav>
+<nav class="nav" id="nav" aria-label="Sections"><a href="#featured">Featured</a><a href="#programs">Programs</a><a href="#log">Log</a><a href="#about">About</a><a href="https://github.com/openbvs" rel="noopener">GitHub ★</a></nav>
 </div>
 <div class="hero"><div class="hero-in">
 <div>
 <span class="eyebrow">openbvs &middot; programs from BVS</span>
 <h1 class="display">The programs we build.</h1>
 <p class="lede">What exists, what is being built, and what is still only an idea.</p>
-<div class="cta"><a class="btn" href="#programs">Browse the programs</a><a class="btn ghost" href="#log">Read the log</a></div>
+<div class="cta"><a class="btn" href="#featured">See the programs</a><a class="btn ghost" href="https://github.com/openbvs" rel="noopener">★ Star us on GitHub</a></div>
 </div>
 </div></div>
 </div>
 </header>
 <main>
-<section class="section" id="featured">
+<section class="section first" id="featured">
 <div class="wrap">
-<span class="eyebrow">Featured</span>
-<h2 class="h2">Start with these seven.</h2>
-<p class="sub">Live means you can use it today. Building means it works but is not public yet. Seed means an idea we are still turning over.</p>
+<p class="sub" style="font-size:14px;max-width:none">Live: use it today. Building: works, not public yet. Seed: still an idea. Code: <a href="https://github.com/openbvs" rel="noopener">github.com/openbvs</a>.</p>
 <div class="grid">
 <div class="card"><div class="txt"><span class="kicker">01 · Voice</span><h3>BVS Voice</h3><p>Real-time voice translation for live events, in 70 languages.</p></div><div class="foot"><span class="chip live"><i></i>live</span><a href="https://bvsvoice.com" rel="noopener">Open →</a></div></div>
-<div class="card"><div class="txt"><div class="head"><img class="ic" src="/apps/bvsly-icon.webp" alt="" width="56" height="56"><div><span class="kicker">02 · Links</span><h3>bvsly</h3></div></div><img class="shot" src="/apps/bvsly-shot.webp" alt="bvsly on iPhone" width="440" height="956" loading="lazy"><p>Links, QR codes and files, sent safely.</p></div><div class="foot"><span class="chip live"><i></i>live</span><a href="https://bvsly.com" rel="noopener">Open →</a></div><span class="store">iPhone and Android · in testing</span></div>
-<div class="card"><div class="txt"><div class="head"><img class="ic" src="/apps/qrcode-icon.webp" alt="" width="56" height="56"><div><span class="kicker">03 · Safety</span><h3>BVS QR Code</h3></div></div><img class="shot" src="/apps/qrcode-shot.webp" alt="BVS QR Code on iPhone" width="440" height="956" loading="lazy"><p>See where a QR code leads before you open it. Warns about subscription and payment traps.</p></div><div class="foot"><span class="chip live"><i></i>live</span><a href="https://app.openbvs.com/bvs-qrcode/" rel="noopener">Open →</a></div><span class="store"><a href="https://play.google.com/store/apps/details?id=com.bvsmedya.qrcode" rel="noopener">Google Play ↗</a> · App Store · in review</span></div>
-<div class="card"><div class="txt"><div class="head"><img class="ic" src="/apps/pass-icon.webp" alt="" width="56" height="56"><div><span class="kicker">04 · Passwords</span><h3>BVS Pass</h3></div></div><img class="shot" src="/apps/pass-shot.webp" alt="BVS Pass on iPhone" width="440" height="956" loading="lazy"><p>Strong short, long or readable passwords, made on your device. Nothing is stored or sent.</p></div><div class="foot"><span class="chip live"><i></i>live</span><a href="https://app.openbvs.com/bvs-pass/" rel="noopener">Open →</a></div><span class="store"><a href="https://play.google.com/store/apps/details?id=com.bvsmedya.pass" rel="noopener">Google Play ↗</a> · <a href="https://apps.apple.com/app/id6821266452" rel="noopener">App Store ↗</a></span></div>
+<div class="card"><div class="txt"><div class="head"><img class="ic" src="/apps/bvsly-icon.webp" alt="" width="56" height="56"><div><span class="kicker">02 · Links</span><h3>bvsly</h3></div></div><p>Links, QR codes and files, sent safely.</p></div><div class="foot"><span class="chip live"><i></i>live</span><a href="https://bvsly.com" rel="noopener">Open →</a></div><span class="store">iPhone and Android · in testing</span></div>
+<div class="card"><div class="txt"><div class="head"><img class="ic" src="/apps/qrcode-icon.webp" alt="" width="56" height="56"><div><span class="kicker">03 · Safety</span><h3>BVS QR Code</h3></div></div><p>See where a QR code leads before you open it. Warns about subscription and payment traps.</p></div><div class="foot"><span class="chip live"><i></i>live</span><a href="https://app.openbvs.com/bvs-qrcode/" rel="noopener">Open →</a></div><span class="store"><a href="https://play.google.com/store/apps/details?id=com.bvsmedya.qrcode" rel="noopener">Google Play ↗</a> · App Store · in review</span></div>
+<div class="card"><div class="txt"><div class="head"><img class="ic" src="/apps/pass-icon.webp" alt="" width="56" height="56"><div><span class="kicker">04 · Passwords</span><h3>BVS Pass</h3></div></div><p>Strong short, long or readable passwords, made on your device. Nothing is stored or sent.</p></div><div class="foot"><span class="chip live"><i></i>live</span><a href="https://app.openbvs.com/bvs-pass/" rel="noopener">Open →</a></div><span class="store"><a href="https://play.google.com/store/apps/details?id=com.bvsmedya.pass" rel="noopener">Google Play ↗</a> · <a href="https://apps.apple.com/app/id6821266452" rel="noopener">App Store ↗</a></span></div>
 <div class="card"><div class="txt"><span class="kicker">05 · Learning</span><h3>3D Anatomy</h3><p>An interactive 3D spine for students and curious patients.</p></div><div class="foot"><span class="chip live"><i></i>live</span><a href="https://3d.drozguraksan.com" rel="noopener">Open →</a></div></div>
-<div class="card"><div class="txt"><div class="head"><img class="ic" src="/apps/skyriver-icon.webp" alt="" width="56" height="56"><div><span class="kicker">06 · Game</span><h3>BVS Sky River Game</h3></div></div><img class="shot" src="/apps/skyriver-shot.webp" alt="BVS Sky River Game on iPhone" width="440" height="956" loading="lazy"><p>A small river flight game. Fly, refuel and dodge. Works offline, made for the phone.</p></div><div class="foot"><span class="chip live"><i></i>live</span><a href="https://app.openbvs.com/bvs-sky-river/" rel="noopener">Play →</a></div><span class="store">App Store · in review · Google Play · soon</span></div>
-<div class="card"><div class="txt"><div class="head"><img class="ic" src="/apps/octa-icon.webp" alt="" width="56" height="56"><div><span class="kicker">07 · Health</span><h3>BVS Octa</h3></div></div><img class="shot" src="/apps/octa-shot.webp" alt="BVS Octa on iPhone" width="440" height="956" loading="lazy"><p>Daily habits in one place: short exercises, breathing, water and step reminders.</p></div><div class="foot"><span class="chip build"><i></i>building</span><a href="https://app.openbvs.com/" rel="noopener">Coming soon</a></div><span class="store">iPhone and Android · in testing</span></div>
-<div class="card"><div class="txt"><div class="head"><img class="ic" src="/apps/spine-icon.webp" alt="" width="56" height="56"><div><span class="kicker">08 · Exercise</span><h3>BVS Spine</h3></div></div><img class="shot" src="/apps/spine-shot.webp" alt="BVS Spine on iPhone" width="440" height="956" loading="lazy"><p>Simple back and neck exercise videos to follow at home.</p></div><div class="foot"><span class="chip build"><i></i>building</span><a href="https://app.openbvs.com/" rel="noopener">Coming soon</a></div><span class="store">iPhone and Android · in testing</span></div>
-<div class="card"><div class="txt"><div class="head"><img class="ic" src="/apps/icd10-icon.webp" alt="" width="56" height="56"><div><span class="kicker">09 · Medical codes</span><h3>BVS ICD-10</h3></div></div><img class="shot" src="/apps/icd10-shot.webp" alt="BVS ICD-10 on iPhone" width="440" height="956" loading="lazy"><p>Find ICD-10 diagnosis codes in plain language, offline. A code reference, not a diagnostic tool.</p></div><div class="foot"><span class="chip build"><i></i>building</span><a href="https://app.openbvs.com/" rel="noopener">Coming soon</a></div><span class="store">iPhone and Android · in testing</span></div>
+<div class="card"><div class="txt"><div class="head"><img class="ic" src="/apps/skyriver-icon.webp" alt="" width="56" height="56"><div><span class="kicker">06 · Game</span><h3>BVS Sky River Game</h3></div></div><p>A small river flight game. Fly, refuel and dodge. Works offline, made for the phone.</p></div><div class="foot"><span class="chip live"><i></i>live</span><a href="https://app.openbvs.com/bvs-sky-river/" rel="noopener">Play →</a></div><span class="store">App Store · in review · Google Play · soon</span></div>
+<div class="card"><div class="txt"><div class="head"><img class="ic" src="/apps/octa-icon.webp" alt="" width="56" height="56"><div><span class="kicker">07 · Health</span><h3>BVS Octa</h3></div></div><p>Daily habits in one place: short exercises, breathing, water and step reminders.</p></div><div class="foot"><span class="chip build"><i></i>building</span><a href="https://app.openbvs.com/" rel="noopener">Coming soon</a></div><span class="store">iPhone and Android · in testing</span></div>
+<div class="card"><div class="txt"><div class="head"><img class="ic" src="/apps/spine-icon.webp" alt="" width="56" height="56"><div><span class="kicker">08 · Exercise</span><h3>BVS Spine</h3></div></div><p>Simple back and neck exercise videos to follow at home.</p></div><div class="foot"><span class="chip build"><i></i>building</span><a href="https://app.openbvs.com/" rel="noopener">Coming soon</a></div><span class="store">iPhone and Android · in testing</span></div>
+<div class="card"><div class="txt"><div class="head"><img class="ic" src="/apps/icd10-icon.webp" alt="" width="56" height="56"><div><span class="kicker">09 · Medical codes</span><h3>BVS ICD-10</h3></div></div><p>Find ICD-10 diagnosis codes in plain language, offline. A code reference, not a diagnostic tool.</p></div><div class="foot"><span class="chip build"><i></i>building</span><a href="https://app.openbvs.com/" rel="noopener">Coming soon</a></div><span class="store">iPhone and Android · in testing</span></div>
 <div class="card"><div class="txt"><span class="kicker">10 · Measurement</span><h3>SpineYOYO</h3><p>Spinopelvic measurement for research and teaching. Not a diagnostic tool.</p></div><div class="foot"><span class="chip build"><i></i>building</span><a href="#programs">Coming soon</a></div></div>
 <div class="card"><div class="txt"><span class="kicker">11 · Browser</span><h3>Chrome extensions</h3><p>BVS Capture takes full-page screenshots. BVS Notes syncs quick notes to Drive.</p></div><div class="foot"><span class="chip build"><i></i>building</span><a href="#programs">Coming soon</a></div></div>
 <div class="card"><div class="txt"><span class="kicker">12 · Notes · Defter</span><h3>Notebook</h3><p>A small, quiet reader for Markdown files. No setup, no dependencies.</p></div><div class="foot"><span class="chip build"><i></i>building</span><a href="#programs">Coming soon</a></div></div>
 <div class="card seed"><div class="txt"><span class="kicker">13 · Hardware</span><h3>Robot arm</h3><p>A desktop arm that does real work. Just an idea for now.</p></div><div class="foot"><span class="chip seed"><i></i>seed</span><a href="#log">Follow the log</a></div></div>
+<div class="card gh"><div class="txt"><span class="kicker">14 · Open source</span><h3>openbvs.com</h3><p>The code of this page, open under Apache-2.0. Star it, read it, reuse it.</p></div><div class="foot"><span class="chip live"><i></i>live</span><a href="https://github.com/openbvs/openbvs.com" rel="noopener">GitHub ★</a></div></div>
 </div>
 </div>
 </section>
@@ -148,7 +148,7 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 <p class="sub">What we make, and how far along each one is. Anything that touches patients, families or private data is not listed here.</p>
 <div class="tools" role="group" aria-label="Filter programs by status">
 <button class="flt on" data-f="all" type="button">All</button><button class="flt" data-f="live" type="button">Live</button><button class="flt" data-f="build" type="button">Building</button><button class="flt" data-f="seed" type="button">Seed</button>
-<span class="count" id="count" aria-live="polite">17 programs shown</span>
+<span class="count" id="count" aria-live="polite">18 programs shown</span>
 </div>
 <ul class="list" id="list">
 <li data-s="live"><span class="n">P-001</span><b>BVS Voice</b><span class="d">Real-time voice translation for live events</span><span class="chip live"><i></i>live</span></li>
@@ -168,6 +168,7 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 <li data-s="build"><span class="n">P-015</span><b>BVS Octa</b><span class="d">Daily habits: exercise, breathing, water, steps</span><span class="chip build"><i></i>building</span></li>
 <li data-s="build"><span class="n">P-016</span><b>BVS Spine</b><span class="d">Back and neck exercise videos for home</span><span class="chip build"><i></i>building</span></li>
 <li data-s="build"><span class="n">P-017</span><b>BVS ICD-10</b><span class="d">ICD-10 codes in plain language, offline</span><span class="chip build"><i></i>building</span></li>
+<li data-s="live"><span class="n">P-018</span><b>openbvs.com</b><span class="d">The source of this page, on GitHub</span><span class="chip live"><i></i>live</span></li>
 </ul>
 <p class="note">Sample list. The full registry will follow.</p>
 </div>
@@ -180,6 +181,7 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 <p class="lede" style="font-size:18px">Short notes from the work, in the order they happen.</p>
 </div>
 <ul class="log">
+<li><span class="dt">22 DEC 2026</span><div><h3>openbvs is on GitHub</h3><p>github.com/openbvs is open. The first repository is this page itself; the programs follow one at a time.</p></div></li>
 <li><span class="dt">30 SEP 2026</span><div><h3>A mark for openbvs</h3><p>Every BVS brand has a flamingo and a seahorse twin. openbvs takes the seahorse, in turquoise, a colour no other BVS brand uses.</p></div></li>
 <li><span class="dt">30 SEP 2026</span><div><h3>openbvs.com is registered</h3><p>The address is ours. This page is the first draft of what goes there.</p></div></li>
 </ul>

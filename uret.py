@@ -15,6 +15,7 @@ featured = [
  ("11 · Browser","Chrome extensions","BVS Capture takes full-page screenshots. BVS Notes syncs quick notes to Drive.","build","#programs","Coming soon",None,None),
  ("12 · Notes · Defter","Notebook","A small, quiet reader for Markdown files. No setup, no dependencies.","build","#programs","Coming soon",None,None),
  ("13 · Hardware","Robot arm","A desktop arm that does real work. Just an idea for now.","seed","#log","Follow the log",None,None),
+ ("14 · Open source","openbvs.com","The code of this page, open under Apache-2.0. Star it, read it, reuse it.","live","https://github.com/openbvs/openbvs.com","GitHub ★",None,None),
 ]
 rows = [
  ("P-001","BVS Voice","Real-time voice translation for live events","live"),
@@ -34,8 +35,10 @@ rows = [
  ("P-015","BVS Octa","Daily habits: exercise, breathing, water, steps","build"),
  ("P-016","BVS Spine","Back and neck exercise videos for home","build"),
  ("P-017","BVS ICD-10","ICD-10 codes in plain language, offline","build"),
+ ("P-018","openbvs.com","The source of this page, on GitHub","live"),
 ]
 log = [
+ ("22 DEC 2026","openbvs is on GitHub","github.com/openbvs is open. The first repository is this page itself; the programs follow one at a time."),
  ("30 SEP 2026","A mark for openbvs","Every BVS brand has a flamingo and a seahorse twin. openbvs takes the seahorse, in turquoise, a colour no other BVS brand uses."),
  ("30 SEP 2026","openbvs.com is registered","The address is ours. This page is the first draft of what goes there."),
 ]
@@ -53,10 +56,11 @@ def magaza(m):
     return " · ".join(out)
 def card(k, n, d, s, h, l, img=None, store=None):
     cls = "card seed" if s == "seed" else "card"
+    if "github.com" in h: cls += " gh"
     rel = ' rel="noopener"' if h.startswith("http") else ""
     head = (f'<div class="head"><img class="ic" src="/apps/{img}-icon.webp" alt="" width="56" height="56"><div><span class="kicker">{e(k)}</span><h3>{e(n)}</h3></div></div>'
             if img else f'<span class="kicker">{e(k)}</span><h3>{e(n)}</h3>')
-    shot = (f'<img class="shot" src="/apps/{img}-shot.webp" alt="{e(n)} on iPhone" width="440" height="956" loading="lazy">' if img else "")
+    shot = ""  # sıkı ızgara (22 Ara 2026, Hocam: "6-7 program bir ekrana sığmalı") — ekran görüntüsü kartta gösterilmiyor
     mag = (f'<span class="store">{magaza(store)}</span>' if store else "")
     return (f'<div class="{cls}"><div class="txt">{head}{shot}<p>{e(d)}</p></div>'
             f'<div class="foot"><span class="{st[s][0]}"><i></i>{st[s][1]}</span><a href="{e(h)}"{rel}>{e(l)}</a></div>{mag}</div>')
