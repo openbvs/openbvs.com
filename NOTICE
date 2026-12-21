@@ -1,0 +1,10 @@
+openbvs.com
+Copyright 2026 BVS Doctors Ltd
+
+The source code in this repository is licensed under the Apache License 2.0.
+
+Not covered by that licence, all rights reserved:
+- the names "openbvs", "BVS" and the names of BVS programs,
+- the seahorse mark (public/openbvs-sea.svg) and all icons (public/*.png, public/*.ico, public/apps/*-icon.webp),
+- app screenshots (public/apps/*-shot.webp) and public/og-image.png,
+- the texts under public/legal/.

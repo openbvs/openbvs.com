@@ -1,0 +1,12 @@
+# openbvs.com vitrin sitesi — statik (Workers Assets). Kaynak tasarım: Claude Design CD-077 (Home v04).
+name = "openbvs"
+compatibility_date = "2026-09-30"
+
+routes = [
+  { pattern = "openbvs.com", custom_domain = true },
+  { pattern = "www.openbvs.com", custom_domain = true }
+]
+
+[assets]
+directory = "./public"
+not_found_handling = "404-page"

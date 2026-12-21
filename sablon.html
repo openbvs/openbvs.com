@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>openbvs — programs from BVS</title>
+<meta name="description" content="What BVS builds, and how far along each program is.">
+<meta property="og:title" content="openbvs — programs from BVS">
+<meta property="og:description" content="What exists, what is being built, and what is still only an idea.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://openbvs.com/">
+<meta property="og:site_name" content="openbvs">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://openbvs.com/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="openbvs: a turquoise seahorse mark beside the words 'The programs we build.'">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="openbvs — programs from BVS">
+<meta name="twitter:description" content="What exists, what is being built, and what is still only an idea.">
+<meta name="twitter:image" content="https://openbvs.com/og-image.png">
+<meta name="theme-color" content="#0A0F1D">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/openbvs-sea.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="canonical" href="https://openbvs.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;display=swap">
+<style>
+:root{--night:#0A0F1D;--night-2:#121A30;--night-line:rgba(160,184,230,.18);--paper:#FBFBFC;--paper-2:#F2F4F8;--line:#DCE1EA;--ink:#141B2D;--ink-2:#4A5367;--ink-3:#6B7385;--sea:#0B8A96;--sea-ink:#0B6E78;--sea-lit:#14B8C4;--sea-soft:#E4F5F6;--on-night:#F4F6FB;--on-night-2:#B9C3D8;--serif:'Newsreader',Georgia,serif;--sans:'IBM Plex Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--sea-ink);text-decoration:none}a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--sea-lit);outline-offset:3px}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.015em;text-wrap:balance}p{text-wrap:pretty}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 32px}
+.night{background:var(--night);color:var(--on-night)}.night a{color:var(--on-night)}.night a:hover{color:#fff}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sea-ink)}.night .eyebrow{color:var(--sea-lit)}
+.top{position:relative;display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:24px}
+.menu-btn{display:none;align-items:center;justify-content:center;width:44px;height:44px;border-radius:8px;border:1px solid var(--night-line);background:transparent;color:var(--on-night);cursor:pointer}
+.menu-btn:hover{background:var(--night-2)}
+.menu-btn svg{width:22px;height:22px;display:block}
+.menu-btn .x{display:none}.menu-btn[aria-expanded="true"] .x{display:block}.menu-btn[aria-expanded="true"] .b{display:none}
+.brand{min-height:44px;display:flex;align-items:center;gap:12px;font-size:24px;letter-spacing:-.02em;color:var(--on-night)}.brand img{width:38px;height:38px;display:block}.brand .o{font-weight:400;opacity:.85}.brand b{font-weight:600}
+.nav{display:flex;gap:28px;font-size:15px}.nav a{color:var(--on-night-2);display:inline-flex;align-items:center;min-height:44px}.nav a:hover{color:#fff;text-decoration:none}
+.hero{padding:88px 0 112px}
+.hero-in{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.display{font-size:clamp(48px,7vw,96px);line-height:1.02;margin:20px 0 24px}
+.lede{font-size:21px;line-height:1.55;color:var(--on-night-2);max-width:56ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:11px 22px;border-radius:6px;font-size:15px;font-weight:600;background:var(--sea);color:#fff;border:1px solid transparent}.btn:hover{background:var(--sea-ink);color:#fff;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--on-night);border-color:var(--night-line)}.btn.ghost:hover{background:var(--night-2)}
+.mark{justify-self:start;width:min(100%,340px)}.mark img{width:100%;display:block}
+.section{padding:88px 0}.band{background:var(--paper-2)}
+.h2{font-size:clamp(28px,3.2vw,40px);line-height:1.12;margin:14px 0 14px}
+.sub{font-size:18px;color:var(--ink-2);max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:44px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.card.seed{grid-column:1/-1;background:transparent;border-style:dashed;flex-direction:row;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.card .txt{display:flex;flex-direction:column;gap:12px}.card.seed .txt{max-width:60ch}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+.card h3{font-size:26px;line-height:1.15}.card p{font-size:15px;color:var(--ink-2)}
+.card .foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:8px;font-size:14px;gap:16px}.card .foot a{display:inline-flex;align-items:center;min-height:44px}
+.card.seed .foot{margin-top:0;padding-top:0}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:4px 11px;border-radius:999px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;border:1px solid var(--line);color:var(--ink-2);background:#fff;white-space:nowrap}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--ink-3);display:block}
+.chip.live{border-color:transparent;background:var(--sea-soft);color:var(--sea-ink)}.chip.live i{background:var(--sea)}
+.chip.build i{background:transparent;border:1.5px solid var(--sea)}
+.chip.seed{border-style:dashed}
+.card .head{display:flex;align-items:center;gap:14px}.card .head h3{margin:2px 0 0}
+.card .ic{width:56px;height:56px;border-radius:13px;flex:none;box-shadow:0 0 0 1px var(--line)}
+.card .shot{display:block;width:100%;max-width:210px;height:auto;margin:4px auto 2px;border-radius:12px;border:1px solid var(--line)}
+.card .store{font-family:var(--mono);font-size:12px;color:var(--ink-3)}.card .store a{color:var(--sea-ink);font-weight:500}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:36px}
+.flt{font-family:var(--mono);font-size:13px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer}
+.flt:hover{border-color:var(--sea)}.flt.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.count{margin-left:auto;font-family:var(--mono);font-size:12px;color:var(--ink-3)}
+.list{margin:20px 0 0;padding:0;list-style:none}
+.list li{display:grid;grid-template-columns:110px minmax(140px,240px) 1fr auto;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--line)}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.list li[hidden]{display:none}
+.list .n{font-family:var(--mono);font-size:12px;color:var(--ink-3);letter-spacing:.06em}.list b{font-weight:600}.list span.d{color:var(--ink-2);font-size:15px}
+.note{margin-top:20px;font-family:var(--mono);font-size:12px;color:var(--ink-3)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:64px;align-items:start}
+.log{margin:0;padding:0;list-style:none;display:flex;flex-direction:column}
+.log li{padding:20px 0;border-top:1px solid var(--night-line);display:grid;grid-template-columns:120px 1fr;gap:20px}
+.log li:last-child{border-bottom:1px solid var(--night-line)}
+.log .dt{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--sea-lit);padding-top:4px}
+.log h3{font-size:22px;margin-bottom:4px}.log p{color:var(--on-night-2);font-size:15px}
+.about{max-width:70ch}.about p{font-size:19px;color:var(--ink-2);margin-top:20px}
+.foot-band{padding:56px 0 64px}.foot-in{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-start}
+.foot-in p{font-size:14px;color:var(--on-night-2);max-width:56ch}.foot-in p a{display:inline-block;padding:13px 2px;margin:-13px 0}.flinks{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:8px}.flinks a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;color:var(--on-night-2)}.flinks a:hover{color:#fff}.coline{font-size:13px;color:var(--on-night-2);max-width:none;margin-top:18px}.sig{display:inline-grid;grid-template-columns:auto auto;justify-items:start;align-items:baseline;font-size:40px;line-height:1;font-family:var(--sans);color:var(--on-night)}.sig .so{font-weight:400;letter-spacing:-.035em}.sig .sb{font-weight:700;letter-spacing:-.035em}.sig .sr{grid-column:1/-1;justify-self:stretch;height:max(.04em,2px);background:var(--sea-lit);margin:.2em 0 .24em}.sig .sc{grid-column:1/-1;justify-self:center;font-weight:500;font-size:.3em;color:var(--on-night-2);white-space:pre}.foot-in .contact{display:flex;width:max-content;margin-top:16px;align-items:center;min-height:44px;font-size:15px;color:var(--sea-lit)}.foot-in .fb{display:flex;align-items:center;gap:12px;font-size:20px}
+.foot-in .fb img{width:30px;height:30px}.foot-in .big{display:block;width:150px;height:150px;margin-bottom:22px}
+@media (max-width:860px){.hero-in,.split{grid-template-columns:minmax(0,1fr);gap:40px}.mark{justify-self:start;width:200px}.wrap{padding:0 20px}.section{padding:64px 0}.list li{grid-template-columns:1fr auto;gap:6px 12px}.list .n,.list span.d{grid-column:1/-1}.log li{grid-template-columns:1fr;gap:4px}.menu-btn{display:inline-flex}.nav{display:none;position:absolute;left:-20px;right:-20px;top:100%;z-index:10;flex-direction:column;gap:0;padding:8px 20px 20px;background:var(--night);border-top:1px solid var(--night-line);border-bottom:1px solid var(--night-line)}.nav.open{display:flex}.nav a{font-size:18px;border-bottom:1px solid var(--night-line)}.nav a:last-child{border-bottom:0}.hero{padding:48px 0 64px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="night" id="top">
+<div class="wrap">
+<div class="top">
+<a class="brand" href="#top"><img src="/openbvs-sea.svg" alt="openbvs seahorse mark" width="38" height="38"><span><span class="o">open</span><b>bvs</b></span></a>
+<button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<nav class="nav" id="nav" aria-label="Sections"><a href="#featured">Featured</a><a href="#programs">Programs</a><a href="#log">Log</a><a href="#about">About</a></nav>
+</div>
+<div class="hero"><div class="hero-in">
+<div>
+<span class="eyebrow">openbvs &middot; programs from BVS</span>
+<h1 class="display">The programs we build.</h1>
+<p class="lede">What exists, what is being built, and what is still only an idea.</p>
+<div class="cta"><a class="btn" href="#programs">Browse the programs</a><a class="btn ghost" href="#log">Read the log</a></div>
+</div>
+</div></div>
+</div>
+</header>
+<main>
+<section class="section" id="featured">
+<div class="wrap">
+<span class="eyebrow">Featured</span>
+<h2 class="h2">Start with these seven.</h2>
+<p class="sub">Live means you can use it today. Building means it works but is not public yet. Seed means an idea we are still turning over.</p>
+<div class="grid">
+{{CARDS}}
+</div>
+</div>
+</section>
+<section class="section band" id="programs">
+<div class="wrap">
+<span class="eyebrow">Programs</span>
+<h2 class="h2">All programs.</h2>
+<p class="sub">What we make, and how far along each one is. Anything that touches patients, families or private data is not listed here.</p>
+<div class="tools" role="group" aria-label="Filter programs by status">
+<button class="flt on" data-f="all" type="button">All</button><button class="flt" data-f="live" type="button">Live</button><button class="flt" data-f="build" type="button">Building</button><button class="flt" data-f="seed" type="button">Seed</button>
+<span class="count" id="count" aria-live="polite">{{N}} programs shown</span>
+</div>
+<ul class="list" id="list">
+{{ROWS}}
+</ul>
+<p class="note">Sample list. The full registry will follow.</p>
+</div>
+</section>
+<section class="section night" id="log">
+<div class="wrap"><div class="split">
+<div>
+<span class="eyebrow">Log</span>
+<h2 class="h2">Built in the open, one entry at a time.</h2>
+<p class="lede" style="font-size:18px">Short notes from the work, in the order they happen.</p>
+</div>
+<ul class="log">
+{{LOG}}
+</ul>
+</div></div>
+</section>
+<section class="section" id="about">
+<div class="wrap"><div class="about">
+<span class="eyebrow">About</span>
+<h2 class="h2">Programs from BVS, in one place.</h2>
+<p>openbvs is where we show what we are making and how far along it is: what exists, what is being built, and what is still only an idea.</p>
+</div></div>
+</section>
+</main>
+<footer class="night foot-band">
+<div class="wrap"><div class="foot-in">
+<div>
+<img class="big" src="/openbvs-sea.svg" alt="openbvs seahorse mark" width="150" height="150">
+<div class="sig" role="img" aria-label="openbvs, BVS Doctors London"><span class="so">open</span><b class="sb">bvs</b><span class="sr"></span><span class="sc">BVS Doctors London</span></div>
+<a class="contact" href="mailto:hello@openbvs.com">hello@openbvs.com</a>
+</div>
+<p>Nothing here is medical advice. Clinical products live under their own brands, such as <a href="https://bvsdoctors.uk" rel="noopener">BVS Doctors</a>.</p>
+</div>
+<nav class="flinks" aria-label="Legal">{{FLINKS}}</nav>
+<p class="coline">&copy; 2026 BVS Doctors Ltd. openbvs is operated by BVS Doctors Ltd, registered in England and Wales (Company No. 16987192). Registered office: 71-75 Shelton Street, London, WC2H 9JQ, United Kingdom.</p>
+</div>
+</footer>
+<script>
+(function(){
+  var mb=document.getElementById('menu-btn'),nav=document.getElementById('nav');
+  function setMenu(o){mb.setAttribute('aria-expanded',o?'true':'false');nav.classList.toggle('open',o);}
+  mb.addEventListener('click',function(){setMenu(mb.getAttribute('aria-expanded')!=='true')});
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A')setMenu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mb.getAttribute('aria-expanded')==='true'){setMenu(false);mb.focus()}});
+  window.addEventListener('resize',function(){if(window.innerWidth>860)setMenu(false)});
+})();
+(function(){
+  var btns=document.querySelectorAll('.flt'),rows=document.querySelectorAll('#list li'),count=document.getElementById('count');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f'),n=0;
+    btns.forEach(function(x){x.classList.toggle('on',x===b)});
+    rows.forEach(function(r){var show=f==='all'||r.getAttribute('data-s')===f;r.hidden=!show;if(show)n++});
+    count.textContent=n+(n===1?' program':' programs')+' shown';
+  })});
+})();
+</script>
+<script>
+(function(){var s=document.querySelector('.sig');if(!s)return;function fit(){var o=s.querySelector('.so'),c=s.querySelector('.sc');var x=document.createElement('canvas').getContext('2d');var cs=getComputedStyle(c);x.font=cs.fontWeight+' 100px '+cs.fontFamily;var w1=x.measureText('BVS Doctors').width/100,sp=x.measureText(' ').width/100;c.style.fontSize=(o.getBoundingClientRect().width/(w1+sp))+'px'}(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(fit);addEventListener('resize',fit)})();
+</script>
+</body>
+</html>
