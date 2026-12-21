@@ -133,8 +133,8 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 <div class="card"><div class="txt"><div class="head"><img class="ic" src="/apps/octa-icon.webp" alt="" width="56" height="56"><div><span class="kicker">07 · Health</span><h3>BVS Octa</h3></div></div><p>Daily habits in one place: short exercises, breathing, water and step reminders.</p></div><div class="foot"><span class="chip build"><i></i>building</span><a href="https://app.openbvs.com/" rel="noopener">Coming soon</a></div><span class="store">iPhone and Android · in testing</span></div>
 <div class="card"><div class="txt"><div class="head"><img class="ic" src="/apps/spine-icon.webp" alt="" width="56" height="56"><div><span class="kicker">08 · Exercise</span><h3>BVS Spine</h3></div></div><p>Simple back and neck exercise videos to follow at home.</p></div><div class="foot"><span class="chip build"><i></i>building</span><a href="https://app.openbvs.com/" rel="noopener">Coming soon</a></div><span class="store">iPhone and Android · in testing</span></div>
 <div class="card"><div class="txt"><div class="head"><img class="ic" src="/apps/icd10-icon.webp" alt="" width="56" height="56"><div><span class="kicker">09 · Medical codes</span><h3>BVS ICD-10</h3></div></div><p>Find ICD-10 diagnosis codes in plain language, offline. A code reference, not a diagnostic tool.</p></div><div class="foot"><span class="chip build"><i></i>building</span><a href="https://app.openbvs.com/" rel="noopener">Coming soon</a></div><span class="store">iPhone and Android · in testing</span></div>
-<div class="card"><div class="txt"><span class="kicker">10 · Measurement</span><h3>SpineYOYO</h3><p>Spinopelvic measurement for research and teaching. Not a diagnostic tool.</p></div><div class="foot"><span class="chip build"><i></i>building</span><a href="#programs">Coming soon</a></div></div>
-<div class="card"><div class="txt"><span class="kicker">11 · Browser</span><h3>Chrome extensions</h3><p>BVS Capture takes full-page screenshots. BVS Notes syncs quick notes to Drive.</p></div><div class="foot"><span class="chip build"><i></i>building</span><a href="#programs">Coming soon</a></div></div>
+<div class="card gh"><div class="txt"><span class="kicker">10 · Imaging</span><h3>SpineYOYO Viewer</h3><p>A full DICOM viewer in the browser: CT, MR, X-ray, CD. Images never leave your computer. Not for diagnosis.</p></div><div class="foot"><span class="chip live"><i></i>live</span><a href="https://github.com/openbvs/spineyoyo-viewer" rel="noopener">GitHub ★</a></div><span class="store">Live: viewer.spineyoyo.com · MIT</span></div>
+<div class="card"><div class="txt"><span class="kicker">11 · Browser</span><h3>Chrome extensions</h3><p>Three free extensions: BVS Capture (full-page screenshots), BVS Notes (notes synced to Drive), BVS ICD-10 (diagnosis codes).</p></div><div class="foot"><span class="chip live"><i></i>live</span><a href="https://chromewebstore.google.com/detail/lmmhpdmkjoafkembgafmdfdplhliohpg" rel="noopener">Chrome Web Store →</a></div><span class="store">Capture · Notes · ICD-10</span></div>
 <div class="card"><div class="txt"><span class="kicker">12 · Notes · Defter</span><h3>Notebook</h3><p>A small, quiet reader for Markdown files. No setup, no dependencies.</p></div><div class="foot"><span class="chip build"><i></i>building</span><a href="#programs">Coming soon</a></div></div>
 <div class="card seed"><div class="txt"><span class="kicker">13 · Hardware</span><h3>Robot arm</h3><p>A desktop arm that does real work. Just an idea for now.</p></div><div class="foot"><span class="chip seed"><i></i>seed</span><a href="#log">Follow the log</a></div></div>
 <div class="card gh"><div class="txt"><span class="kicker">14 · Open source</span><h3>openbvs.com</h3><p>The code of this page, open under Apache-2.0. Star it, read it, reuse it.</p></div><div class="foot"><span class="chip live"><i></i>live</span><a href="https://github.com/openbvs/openbvs.com" rel="noopener">GitHub ★</a></div></div>
@@ -148,16 +148,16 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 <p class="sub">What we make, and how far along each one is. Anything that touches patients, families or private data is not listed here.</p>
 <div class="tools" role="group" aria-label="Filter programs by status">
 <button class="flt on" data-f="all" type="button">All</button><button class="flt" data-f="live" type="button">Live</button><button class="flt" data-f="build" type="button">Building</button><button class="flt" data-f="seed" type="button">Seed</button>
-<span class="count" id="count" aria-live="polite">18 programs shown</span>
+<span class="count" id="count" aria-live="polite">19 programs shown</span>
 </div>
 <ul class="list" id="list">
 <li data-s="live"><span class="n">P-001</span><b>BVS Voice</b><span class="d">Real-time voice translation for live events</span><span class="chip live"><i></i>live</span></li>
 <li data-s="live"><span class="n">P-002</span><b>bvsly</b><span class="d">Links, QR codes and files</span><span class="chip live"><i></i>live</span></li>
 <li data-s="live"><span class="n">P-003</span><b>3D Anatomy</b><span class="d">Interactive 3D spine</span><span class="chip live"><i></i>live</span></li>
-<li data-s="build"><span class="n">P-004</span><b>SpineYOYO</b><span class="d">Spinopelvic measurement for teaching</span><span class="chip build"><i></i>building</span></li>
+<li data-s="live"><span class="n">P-004</span><b>SpineYOYO Viewer</b><span class="d">Full DICOM viewer in the browser, open source</span><span class="chip live"><i></i>live</span></li>
 <li data-s="build"><span class="n">P-005</span><b>Notebook</b><span class="d">A quiet Markdown reader (Defter)</span><span class="chip build"><i></i>building</span></li>
-<li data-s="build"><span class="n">P-006</span><b>BVS Capture</b><span class="d">Full-page screenshots in one click</span><span class="chip build"><i></i>building</span></li>
-<li data-s="build"><span class="n">P-007</span><b>BVS Notes</b><span class="d">Quick notes that sync to Drive</span><span class="chip build"><i></i>building</span></li>
+<li data-s="live"><span class="n">P-006</span><b>BVS Capture</b><span class="d">Full-page screenshots in one click (Chrome)</span><span class="chip live"><i></i>live</span></li>
+<li data-s="live"><span class="n">P-007</span><b>BVS Notes</b><span class="d">Quick notes that sync to Drive (Chrome)</span><span class="chip live"><i></i>live</span></li>
 <li data-s="build"><span class="n">P-008</span><b>GGR</b><span class="d">A see-it, send-it routine for handing over files</span><span class="chip build"><i></i>building</span></li>
 <li data-s="build"><span class="n">P-009</span><b>Jev</b><span class="d">A small model that answers yes, no, or ask a human</span><span class="chip build"><i></i>building</span></li>
 <li data-s="build"><span class="n">P-010</span><b>Domain Hunter</b><span class="d">Finds and checks domain names worth having</span><span class="chip build"><i></i>building</span></li>
@@ -169,6 +169,7 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 <li data-s="build"><span class="n">P-016</span><b>BVS Spine</b><span class="d">Back and neck exercise videos for home</span><span class="chip build"><i></i>building</span></li>
 <li data-s="build"><span class="n">P-017</span><b>BVS ICD-10</b><span class="d">ICD-10 codes in plain language, offline</span><span class="chip build"><i></i>building</span></li>
 <li data-s="live"><span class="n">P-018</span><b>openbvs.com</b><span class="d">The source of this page, on GitHub</span><span class="chip live"><i></i>live</span></li>
+<li data-s="live"><span class="n">P-019</span><b>BVS ICD-10 for Chrome</b><span class="d">ICD-10 codes in a browser extension</span><span class="chip live"><i></i>live</span></li>
 </ul>
 <p class="note">Sample list. The full registry will follow.</p>
 </div>
@@ -181,6 +182,7 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 <p class="lede" style="font-size:18px">Short notes from the work, in the order they happen.</p>
 </div>
 <ul class="log">
+<li><span class="dt">22 DEC 2026</span><div><h3>SpineYOYO Viewer is open source</h3><p>A full DICOM viewer that runs in the browser, now public on GitHub under MIT. Radiologists and surgeons: star it, try it, tell us what is missing.</p></div></li>
 <li><span class="dt">22 DEC 2026</span><div><h3>openbvs is on GitHub</h3><p>github.com/openbvs is open. The first repository is this page itself; the programs follow one at a time.</p></div></li>
 <li><span class="dt">30 SEP 2026</span><div><h3>A mark for openbvs</h3><p>Every BVS brand has a flamingo and a seahorse twin. openbvs takes the seahorse, in turquoise, a colour no other BVS brand uses.</p></div></li>
 <li><span class="dt">30 SEP 2026</span><div><h3>openbvs.com is registered</h3><p>The address is ours. This page is the first draft of what goes there.</p></div></li>
