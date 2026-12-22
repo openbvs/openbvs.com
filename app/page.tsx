@@ -44,7 +44,7 @@ export default function Home() {
               <p>openbvs began inside a neurosurgery practice. For years the daily desk work was done by hand: looking up ICD-10 codes one at a time, saving web pages, keeping notes, opening the CD a patient brought in.</p>
               <p>So we started writing small programs for our own desk. When a program proved itself in daily use, we cleaned it up and made it free for everyone: doctors, nurses, students and anyone else who needs it.</p>
               <p>Every program on this page is free. The ones that handle health information keep it on your own device. Some are already open source on GitHub, and more will follow.</p>
-              <p className="imza">Dr. Özgür Akşan, neurosurgeon, and the BVS team · BVS Doctors Ltd, London</p>
+              <p className="imza">The BVS team · BVS Doctors Ltd, London</p>
             </div>
           </div>
         </section>
