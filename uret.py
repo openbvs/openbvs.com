@@ -1,5 +1,5 @@
 # openbvs statik site üretici — Claude Design CD-077 "Home v04" tasarımının statik hâli
-import html, pathlib
+import html, pathlib, programlar
 st = {"live": ("chip live", "live"), "build": ("chip build", "building"), "seed": ("chip seed", "seed")}
 # Kanallar (22 Ara 2026, Hocam: "Web uygulamaları · App Store · Play Store · Chrome Web Store · Download programlar · GitHub")
 # Her bağlantı 22 Ara 2026'da ölçüldü (HTTP 200, mağaza başlığı doğru).
@@ -8,13 +8,13 @@ GP = "https://play.google.com/store/apps/details?id=com.bvsmedya."
 CWS = "https://chromewebstore.google.com/detail/"
 kanallar = [
  ("web", "Web apps", "Open in any browser. Nothing to install.", [
-  ("Voice","BVS Voice","Real-time voice translation for live events, in 70 languages.","live","https://bvsvoice.com","Open →",None,None),
+  ("Voice","BVS Voice","Real-time voice translation for live events, in 70 languages.","live","https://bvsvoice.com","Open →","voice",None),
   ("Links","bvsly","Links, QR codes and files, sent safely.","live","https://bvsly.com","Open →","bvsly",None),
   ("Safety","BVS QR Code","See where a QR code leads before you open it.","live","https://app.openbvs.com/bvs-qrcode/","Open →","qrcode",None),
   ("Passwords","BVS Pass","Strong passwords made on your device. Nothing is stored or sent.","live","https://app.openbvs.com/bvs-pass/","Open →","pass",None),
   ("Game","BVS Sky River Game","A small river flight game. Works offline.","live","https://app.openbvs.com/bvs-sky-river/","Play →","skyriver",None),
-  ("Learning","3D Anatomy","An interactive 3D spine for students and curious patients.","live","https://3d.drozguraksan.com","Open →",None,None),
-  ("Imaging","SpineYOYO Viewer","A full DICOM viewer in the browser. Images stay on your computer.","live","https://viewer.spineyoyo.com","Open →",None,"Not for diagnosis · GH:spineyoyo-viewer"),
+  ("Learning","3D Anatomy","An interactive 3D spine for students and curious patients.","live","https://3d.drozguraksan.com","Open →","anatomy",None),
+  ("Imaging","SpineYOYO Viewer","A full DICOM viewer in the browser. Images stay on your computer.","live","https://viewer.spineyoyo.com","Open →","viewer","Not for diagnosis · GH:spineyoyo-viewer"),
  ]),
  ("app-store", "App Store", "For iPhone and iPad.", [
   ("Safety","BVS QR Code","See where a QR code leads before you open it.","live",AS+"6820980267","App Store →","qrcode",None),
@@ -32,16 +32,16 @@ kanallar = [
   ("Game","BVS Sky River Game","A small river flight game. Works offline.","live",GP+"skyriver","Google Play →","skyriver",None),
  ]),
  ("chrome", "Chrome Web Store", "Free extensions for Chrome.", [
-  ("Screenshots","BVS Capture","Full-page screenshots in one click.","live",CWS+"lmmhpdmkjoafkembgafmdfdplhliohpg","Add to Chrome →",None,None),
-  ("Notes","BVS Notes","Quick notes that sync to your Google Drive.","live",CWS+"hkalghnddgcgmhgekihjfcknhehdgkpm","Add to Chrome →",None,None),
+  ("Screenshots","BVS Capture","Full-page screenshots in one click.","live",CWS+"lmmhpdmkjoafkembgafmdfdplhliohpg","Add to Chrome →","capture",None),
+  ("Notes","BVS Notes","Quick notes that sync to your Google Drive.","live",CWS+"hkalghnddgcgmhgekihjfcknhehdgkpm","Add to Chrome →","notes",None),
   ("Medical codes","BVS ICD-10","ICD-10 codes in your browser. A code reference only.","live",CWS+"dibahpoiognccekphapipjjjfpbkllpe","Add to Chrome →","icd10",None),
  ]),
  ("downloads", "Downloads", "Desktop programs.", [
-  ("Imaging · Windows","SpineYOYO Viewer","The DICOM viewer as a Windows 10 and 11 program.","live","https://spineyoyo.com/en/viewer/","Download →",None,"v0.1.0 · Not for diagnosis · Mac version coming"),
+  ("Imaging · Windows","SpineYOYO Viewer","The DICOM viewer as a Windows 10 and 11 program.","live","https://spineyoyo.com/en/viewer/","Download →","viewer","v0.1.0 · Not for diagnosis · Mac version coming"),
   ("Notes · Defter","Notebook","A small, quiet reader for Markdown files. No setup, no dependencies.","build","#programs","Coming soon",None,None),
  ]),
  ("github", "Open source on GitHub", "The code is public. Read it, try it, reuse it.", [
-  ("Imaging · MIT","spineyoyo-viewer","Full DICOM viewer in the browser. OHIF and Cornerstone3D.","live","https://github.com/openbvs/spineyoyo-viewer","GitHub →",None,None),
+  ("Imaging · MIT","spineyoyo-viewer","Full DICOM viewer in the browser. OHIF and Cornerstone3D.","live","https://github.com/openbvs/spineyoyo-viewer","GitHub →","viewer",None),
   ("Website · Apache-2.0","openbvs.com","The code of this page.","live","https://github.com/openbvs/openbvs.com","GitHub →",None,None),
  ]),
 ]
@@ -65,6 +65,7 @@ rows = [
  ("P-017","BVS ICD-10","ICD-10 codes in plain language, offline","build"),
  ("P-018","openbvs.com","The source of this page, on GitHub","live"),
  ("P-019","BVS ICD-10 for Chrome","ICD-10 codes in a browser extension","live"),
+ ("P-020","BVS Prompter","A camera teleprompter that follows your voice","build"),
 ]
 log = [
  ("22 DEC 2026","SpineYOYO Viewer is open source","A full DICOM viewer that runs in the browser, now public on GitHub under MIT. Radiologists and surgeons: try it, read the code, tell us what is missing."),
@@ -96,8 +97,9 @@ def card(k, n, d, s, h, l, img=None, store=None):
     mag = (f'<span class="store">{magaza(store)}</span>' if store else "")
     return (f'<div class="{cls}"><div class="txt">{head}{shot}<p>{e(d)}</p></div>'
             f'<div class="foot"><span class="{st[s][0]}"><i></i>{st[s][1]}</span><a href="{e(h)}"{rel}>{e(l)}</a></div>{mag}</div>')
+KLOGO = {k:f'<svg class="klogo" viewBox="0 0 24 24" aria-hidden="true"><path d="{programlar.SVG[v]}"/></svg>' for k,v in {"web":"web","app-store":"apple","google-play":"play","chrome":"chrome","downloads":"windows","github":"github"}.items()}
 cards = "\n".join(
- f'<div class="kanal" id="{kid}"><div class="kanal-bas"><h2 class="h3k">{e(bas)}</h2><span class="kanal-alt">{e(alt)}</span></div>'
+ f'<div class="kanal" id="{kid}"><div class="kanal-bas"><h2 class="h3k">{KLOGO.get(kid,"")}{e(bas)}</h2><span class="kanal-alt">{e(alt)}</span></div>'
  f'<div class="grid">' + "\n".join(card(*x) for x in kartlar) + '</div></div>'
  for kid, bas, alt, kartlar in kanallar)
 knav = " ".join(f'<a href="#{kid}">{e(bas)}</a>' for kid, bas, _, _ in kanallar)
@@ -109,6 +111,6 @@ import re as _re
 _L=[("privacy-policy","Privacy Policy"),("terms-of-service","Terms of Service"),("cookie-policy","Cookie Policy"),("data-protection-notice","Data Protection Notice"),("medical-disclaimer","Medical Disclaimer"),("contact-and-complaints","Contact and Complaints")]
 flinks = " ".join(f'<a href="/legal/{a}">{b}</a>' for a,b in _L)
 src = pathlib.Path("sablon.html").read_text(encoding="utf-8")
-out = src.replace("{{CARDS}}", cards).replace("{{ROWS}}", lis).replace("{{LOG}}", logs).replace("{{N}}", str(len(rows))).replace("{{FLINKS}}", flinks).replace("{{KNAV}}", knav)
+out = src.replace("{{CARDS}}", cards).replace("{{ROWS}}", lis).replace("{{LOG}}", logs).replace("{{N}}", str(len(rows))).replace("{{FLINKS}}", flinks).replace("{{KNAV}}", knav).replace("{{PROGS}}", programlar.uret())
 pathlib.Path("public/index.html").write_text(out, encoding="utf-8")
 print("index.html", len(out), "bayt")

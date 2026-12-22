@@ -56,6 +56,7 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:11px 22px;border-radius:6px;font-size:15px;font-weight:600;background:var(--sea);color:#fff;border:1px solid transparent}.btn:hover{background:var(--sea-ink);color:#fff;text-decoration:none}
 .btn.ghost{background:transparent;color:var(--on-night);border-color:var(--night-line)}.btn.ghost:hover{background:var(--night-2)}
 .mark{justify-self:start;width:min(100%,340px)}.mark img{width:100%;display:block}
+.story{padding:72px 0 64px}.story-in{max-width:760px}.story-txt p{font-size:18px;line-height:1.65;color:var(--ink-2);margin-top:16px}.story-txt .imza{font-family:var(--mono);font-size:13px;color:var(--ink-3);letter-spacing:.02em;margin-top:22px}.progs{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px;margin-top:28px}.prog{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 22px 18px;display:flex;flex-direction:column;gap:12px}.prog.soon{border-style:dashed}.prog-bas{display:flex;align-items:center;gap:16px}.prog-bas img{width:64px;height:64px;border-radius:15px;flex:none;box-shadow:0 0 0 1px var(--line)}.prog h3{font-size:22px;line-height:1.15;margin-top:2px}.prog .cumle{font-size:16px;line-height:1.5;color:var(--ink)}.prog .madde{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:7px}.prog .madde li{font-size:14.5px;line-height:1.5;color:var(--ink-2);padding-left:20px;position:relative}.prog .madde li:before{content:"";position:absolute;left:4px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--accent,#0B8A96)}.rozetler{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}.rozet{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:10px;background:#0A0F1D;color:#fff;text-decoration:none;font-size:14px;font-weight:500}.rozet svg{width:18px;height:18px;fill:currentColor;flex:none}.rozet:hover{background:#0B8A96}.rozet:focus-visible{outline:3px solid #0B8A96;outline-offset:2px}.yakinda{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;border:1px dashed var(--line);font-size:14px;color:var(--ink-3)}.klogo{width:22px;height:22px;fill:currentColor;vertical-align:-3px;margin-right:10px}@media (max-width:420px){.progs{grid-template-columns:1fr}.prog{padding:18px 16px 14px}.story-txt p{font-size:17px}}
 .kanal{margin-top:34px}.kanal-bas{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:8px}.h3k{font-size:24px;line-height:1.2}.kanal-alt{font-size:14px;color:var(--ink-3)}.kanal .grid{margin-top:14px}.knav{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.knav a{font-size:14px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
 .section{padding:88px 0}.section.first{padding:20px 0 56px}.section.first .grid{margin-top:14px}.band{background:var(--paper-2)}
 .h2{font-size:clamp(28px,3.2vw,40px);line-height:1.12;margin:14px 0 14px}
@@ -108,21 +109,45 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 <div class="top">
 <a class="brand" href="#top"><img src="/openbvs-sea.svg" alt="openbvs seahorse mark" width="38" height="38"><span><span class="o">open</span><b>bvs</b></span></a>
 <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-<nav class="nav" id="nav" aria-label="Sections"><a href="#featured">Get the apps</a><a href="#programs">Programs</a><a href="#log">Log</a><a href="#about">About</a><a href="https://github.com/openbvs" rel="noopener">GitHub</a></nav>
+<nav class="nav" id="nav" aria-label="Sections"><a href="#story">Our story</a><a href="#apps">Programs</a><a href="#featured">Get the apps</a><a href="#programs">All</a><a href="#log">Log</a><a href="#about">About</a><a href="https://github.com/openbvs" rel="noopener">GitHub</a></nav>
 </div>
 <div class="hero"><div class="hero-in">
 <div>
 <span class="eyebrow">openbvs &middot; programs from BVS</span>
-<h1 class="display">The programs we build.</h1>
-<p class="lede">What exists, what is being built, and what is still only an idea.</p>
-<div class="cta"><a class="btn" href="#featured">See the programs</a><a class="btn ghost" href="https://github.com/openbvs" rel="noopener">Code on GitHub</a></div>
+<h1 class="display">Free programs, made at a doctor’s desk.</h1>
+<p class="lede">Tools for medicine and everyday work. Every program here is free.</p>
+<div class="cta"><a class="btn" href="#apps">See the programs</a><a class="btn ghost" href="#story">Our story</a><a class="btn ghost" href="https://github.com/openbvs" rel="noopener">Code on GitHub</a></div>
 </div>
 </div></div>
 </div>
 </header>
 <main>
+<section class="section story" id="story">
+<div class="wrap story-in">
+<span class="eyebrow">Our story</span>
+<h2 class="h2">Built at a surgeon’s desk, then given away.</h2>
+<div class="story-txt">
+<p>openbvs began inside a neurosurgery practice. For years the daily desk work was done by hand: looking up ICD-10 codes one at a time, saving web pages, keeping notes, opening the CD a patient brought in.</p>
+<p>So we started writing small programs for our own desk. When a program proved itself in daily use, we cleaned it up and made it free for everyone: doctors, nurses, students and anyone else who needs it.</p>
+<p>Every program on this page is free. The ones that handle health information keep it on your own device. Some are already open source on GitHub, and more will follow.</p>
+<p class="imza">Dr. Özgür Akşan, neurosurgeon, and the BVS team · BVS Doctors Ltd, London</p>
+</div>
+</div>
+</section>
+<section class="section band" id="apps">
+<div class="wrap">
+<span class="eyebrow">Programs</span>
+<h2 class="h2">What each program does.</h2>
+<p class="sub">All free. Pick a program, then the place to get it.</p>
+<div class="progs">
+{{PROGS}}
+</div>
+</div>
+</section>
 <section class="section first" id="featured">
 <div class="wrap">
+<span class="eyebrow">Get the apps</span>
+<h2 class="h2">Where to get them.</h2>
 <p class="sub" style="font-size:14px;max-width:none">Live: use it today. Building: works, not public yet. Seed: still an idea. Code: <a href="https://github.com/openbvs" rel="noopener">github.com/openbvs</a>.</p>
 <nav class="knav" aria-label="Where to get them">{{KNAV}}</nav>
 {{CARDS}}
