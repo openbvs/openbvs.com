@@ -2,8 +2,8 @@
 import { useEffect, useState } from 'react';
 
 const baglantilar = [
-  ['#story', 'Our story'], ['#ai', 'AI tools'], ['#apps', 'Programs'], ['#featured', 'Get the apps'], ['#programs', 'All'],
-  ['#log', 'Log'], ['#about', 'About'], ['https://github.com/openbvs', 'GitHub'],
+  ['#apps', 'Programs'], ['#featured', 'Get the apps'], ['#programs', 'All'], ['#log', 'Log'],
+  ['#about', 'About'], ['#ai', 'AI tools'], ['#story', 'Our story'], ['https://github.com/openbvs', 'GitHub'],
 ] as const;
 
 export default function Menu() {

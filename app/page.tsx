@@ -25,39 +25,16 @@ export default function Home() {
           </div>
           <div className="hero"><div className="hero-in"><div>
             <span className="eyebrow">openbvs · programs from BVS</span>
-            <h1 className="display">Useful software, for everyone.</h1>
-            <p className="lede">Imaging and spine tools, everyday utilities and games. Most programs are free; some are open source.</p>
+            <h1 className="display">The programs we build.</h1>
+            <p className="lede">What exists, what is being built, and what is still only an idea.</p>
             <div className="cta">
-              <a className="btn" href="#ai">See the programs</a>
-              <a className="btn ghost" href="#story">Our story</a>
+              <a className="btn" href="#apps">See the programs</a>
               <a className="btn ghost" href="https://github.com/openbvs" target="_blank" rel="noopener noreferrer">Code on GitHub</a>
             </div>
           </div></div></div>
         </div>
       </header>
       <main>
-        <section className="section story" id="story">
-          <div className="wrap story-in">
-            <span className="eyebrow">Our story</span>
-            <h2 className="h2">Small programs that do one job well.</h2>
-            <div className="story-txt">
-              <p>openbvs makes programs that each solve one real problem: a DICOM viewer that runs in the browser, a QR scanner that shows where a code leads before it opens, a password generator that never sends anything, a retro flight game.</p>
-              <p>Every program is used every day before it is released. When it holds up, we clean it up and publish it on the web, in the app stores and on GitHub.</p>
-              <p>Most programs are free. The ones that handle personal or health information keep it on your own device. Some are already open source on GitHub, and more will follow.</p>
-              <p className="imza">The BVS team · BVS Doctors Ltd, London</p>
-            </div>
-          </div>
-        </section>
-
-        <section className="section ai-band" id="ai">
-          <div className="wrap">
-            <span className="eyebrow">Our main work</span>
-            <h2 className="h2">AI-supported spine tools.</h2>
-            <p className="sub">Three tools for spine imaging and training: practise a screw, open the images, measure the spine. For education, research and measurement, not for diagnosis.</p>
-            <div className="progs ai-progs">{veri.onecikan.map((p) => <Program key={p.id} p={p} ai />)}</div>
-          </div>
-        </section>
-
         <section className="section band" id="apps">
           <div className="wrap">
             <span className="eyebrow">Programs</span>
@@ -111,6 +88,28 @@ export default function Home() {
             <h2 className="h2">Programs from BVS, in one place.</h2>
             <p>openbvs is where we show what we are making and how far along it is: what exists, what is being built, and what is still only an idea.</p>
           </div></div>
+        </section>
+
+        <section className="section ai-band" id="ai">
+          <div className="wrap">
+            <span className="eyebrow">Our main work</span>
+            <h2 className="h2">AI-supported spine tools.</h2>
+            <p className="sub">Three tools for spine imaging and training: practise a screw, open the images, measure the spine. For education, research and measurement, not for diagnosis.</p>
+            <div className="progs ai-progs">{veri.onecikan.map((p) => <Program key={p.id} p={p} ai />)}</div>
+          </div>
+        </section>
+
+        <section className="section story" id="story">
+          <div className="wrap story-in">
+            <span className="eyebrow">Our story</span>
+            <h2 className="h2">Small programs that do one job well.</h2>
+            <div className="story-txt">
+              <p>openbvs makes programs that each solve one real problem: a DICOM viewer that runs in the browser, a QR scanner that shows where a code leads before it opens, a password generator that never sends anything, a retro flight game.</p>
+              <p>Every program is used every day before it is released. When it holds up, we clean it up and publish it on the web, in the app stores and on GitHub.</p>
+              <p>Most programs are free. The ones that handle personal or health information keep it on your own device. Some are already open source on GitHub, and more will follow.</p>
+              <p className="imza">The BVS team · BVS Doctors Ltd, London</p>
+            </div>
+          </div>
         </section>
       </main>
       <footer className="night foot-band">
