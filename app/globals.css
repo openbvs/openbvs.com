@@ -68,3 +68,17 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 .foot-in .fb img{width:30px;height:30px}.foot-in .big{display:block;width:150px;height:150px;margin-bottom:22px}
 @media (max-width:860px){.hero-in,.split{grid-template-columns:minmax(0,1fr);gap:40px}.mark{justify-self:start;width:200px}.wrap{padding:0 20px}.section{padding:64px 0}.list li{grid-template-columns:1fr auto;gap:6px 12px}.list .n,.list span.d{grid-column:1/-1}.log li{grid-template-columns:1fr;gap:4px}.menu-btn{display:inline-flex}.nav{display:none;position:absolute;left:-20px;right:-20px;top:100%;z-index:10;flex-direction:column;gap:0;padding:8px 20px 20px;background:var(--night);border-top:1px solid var(--night-line);border-bottom:1px solid var(--night-line)}.nav.open{display:flex}.nav a{font-size:18px;border-bottom:1px solid var(--night-line)}.nav a:last-child{border-bottom:0}.hero{padding:20px 0 32px}.section.first{padding:20px 0 48px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* 22 Ara 2026 · kutular 3B gölgeli (Hocam), öne çıkan yapay zekâ destekli bölüm */
+.card,.prog{border-color:#D3DAE6;box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 1px 2px rgba(15,23,42,.06),0 6px 14px -4px rgba(15,23,42,.12),0 18px 32px -18px rgba(15,23,42,.28);transition:transform .18s ease,box-shadow .18s ease}
+.card:hover,.prog:hover{transform:translateY(-3px);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 2px 4px rgba(15,23,42,.08),0 12px 22px -6px rgba(15,23,42,.18),0 28px 44px -20px rgba(15,23,42,.36)}
+.card{background:linear-gradient(180deg,#fff 0%,#F8FAFC 100%);border-radius:14px;padding:16px 18px 8px}
+.card.seed{box-shadow:none}.card.seed:hover{transform:none}
+.card .ic{width:48px;height:48px;border-radius:12px;box-shadow:0 0 0 1px var(--line),0 3px 8px -2px rgba(15,23,42,.25)}
+.prog-bas img{box-shadow:0 0 0 1px var(--line),0 4px 10px -3px rgba(15,23,42,.3)}
+.card p{-webkit-line-clamp:3}
+.ai-band{background:linear-gradient(180deg,#EAF6F7 0%,var(--paper) 100%)}
+.ai-progs{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.prog.ai{border:1px solid rgba(11,138,150,.45);background:linear-gradient(180deg,#fff 0%,#F3FBFB 100%)}
+.prog.ai .prog-bas img{width:76px;height:76px;border-radius:18px}
+.ai-rozet{display:table;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:var(--sea);color:#fff;border-radius:999px;padding:3px 10px;margin-bottom:6px}
+@media (prefers-reduced-motion:reduce){.card,.prog{transition:none}.card:hover,.prog:hover{transform:none}}

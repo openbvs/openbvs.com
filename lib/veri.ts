@@ -12,7 +12,7 @@ export const veri = {
     {
      "kicker": "Voice",
      "ad": "BVS Voice",
-     "metin": "Real-time voice translation for live events, in 70 languages.",
+     "metin": "Live voice translation for consultations, lectures and congresses. Open a room, share one link; everyone listens in their own language. No app, no booths.",
      "durum": "live",
      "href": "https://bvsvoice.com",
      "etiket": "Open →",
@@ -22,7 +22,7 @@ export const veri = {
     {
      "kicker": "Links",
      "ad": "bvsly",
-     "metin": "Links, QR codes and files, sent safely.",
+     "metin": "Short links that never change, a QR code for every link, large files sent with an expiring link, shared boxes and notebooks.",
      "durum": "live",
      "href": "https://bvsly.com",
      "etiket": "Open →",
@@ -32,7 +32,7 @@ export const veri = {
     {
      "kicker": "Safety",
      "ad": "BVS QR Code",
-     "metin": "See where a QR code leads before you open it.",
+     "metin": "Scan a QR code and see where it really leads before anything opens. Warns about subscription and payment traps.",
      "durum": "live",
      "href": "https://app.openbvs.com/bvs-qrcode/",
      "etiket": "Open →",
@@ -42,7 +42,7 @@ export const veri = {
     {
      "kicker": "Passwords",
      "ad": "BVS Pass",
-     "metin": "Strong passwords made on your device. Nothing is stored or sent.",
+     "metin": "Strong passwords made on your own device: short, long or easy to read aloud. Nothing is stored, nothing is sent.",
      "durum": "live",
      "href": "https://app.openbvs.com/bvs-pass/",
      "etiket": "Open →",
@@ -52,21 +52,21 @@ export const veri = {
     {
      "kicker": "Game",
      "ad": "BVS Sky River Game",
-     "metin": "A small river flight game. Works offline.",
+     "metin": "A retro river flight game: fly up the river, refuel, dodge. Made for the phone and works offline.",
      "durum": "live",
      "href": "https://app.openbvs.com/bvs-sky-river/",
-     "etiket": "Play →",
+     "etiket": "Open →",
      "ikon": "skyriver",
      "magaza": null
     },
     {
-     "kicker": "Learning",
-     "ad": "3D Anatomy",
-     "metin": "An interactive 3D spine for students and curious patients.",
+     "kicker": "3D teaching",
+     "ad": "3D Neurosurgery",
+     "metin": "A free 3D resource for brain and spine surgery: models built from real anatomy, short animations and learning objectives.",
      "durum": "live",
-     "href": "https://3d.drozguraksan.com",
+     "href": "https://3dneurosurgery.org",
      "etiket": "Open →",
-     "ikon": "anatomy",
+     "ikon": "3dn",
      "magaza": null
     },
     {
@@ -78,6 +78,16 @@ export const veri = {
      "etiket": "Open →",
      "ikon": "viewer",
      "magaza": "Not for diagnosis · GH:spineyoyo-viewer"
+    },
+    {
+     "kicker": "Training",
+     "ad": "SpineAim",
+     "metin": "A C1 screw placement simulator on a 3D vertebra, graded against the reference technique.",
+     "durum": "live",
+     "href": "https://spinecos.com/spineaim/index.html?lang=en",
+     "etiket": "Open →",
+     "ikon": "spineaim",
+     "magaza": null
     }
    ]
   },
@@ -89,7 +99,7 @@ export const veri = {
     {
      "kicker": "Safety",
      "ad": "BVS QR Code",
-     "metin": "See where a QR code leads before you open it.",
+     "metin": "Scan a QR code and see where it really leads before anything opens. Warns about subscription and payment traps.",
      "durum": "live",
      "href": "https://apps.apple.com/app/id6820980267",
      "etiket": "App Store →",
@@ -99,7 +109,7 @@ export const veri = {
     {
      "kicker": "Passwords",
      "ad": "BVS Pass",
-     "metin": "Strong passwords made on your device.",
+     "metin": "Strong passwords made on your own device: short, long or easy to read aloud. Nothing is stored, nothing is sent.",
      "durum": "live",
      "href": "https://apps.apple.com/app/id6821266452",
      "etiket": "App Store →",
@@ -109,7 +119,7 @@ export const veri = {
     {
      "kicker": "Links",
      "ad": "bvsly",
-     "metin": "Links, QR codes and files, sent safely.",
+     "metin": "Short links that never change, a QR code for every link, large files sent with an expiring link, shared boxes and notebooks.",
      "durum": "live",
      "href": "https://apps.apple.com/app/id6821698348",
      "etiket": "App Store →",
@@ -119,7 +129,7 @@ export const veri = {
     {
      "kicker": "Exercise",
      "ad": "BVS Spine",
-     "metin": "Back and neck exercise videos to follow at home.",
+     "metin": "Short back and neck exercise videos from a spine surgeon, to follow at home.",
      "durum": "live",
      "href": "https://apps.apple.com/app/id6821702822",
      "etiket": "App Store →",
@@ -129,7 +139,7 @@ export const veri = {
     {
      "kicker": "Game",
      "ad": "BVS Sky River Game",
-     "metin": "A small river flight game. Works offline.",
+     "metin": "A retro river flight game: fly up the river, refuel, dodge. Made for the phone and works offline.",
      "durum": "live",
      "href": "https://apps.apple.com/app/id6825669476",
      "etiket": "App Store →",
@@ -146,7 +156,7 @@ export const veri = {
     {
      "kicker": "Safety",
      "ad": "BVS QR Code",
-     "metin": "See where a QR code leads before you open it.",
+     "metin": "Scan a QR code and see where it really leads before anything opens. Warns about subscription and payment traps.",
      "durum": "live",
      "href": "https://play.google.com/store/apps/details?id=com.bvsmedya.qrcode",
      "etiket": "Google Play →",
@@ -156,7 +166,7 @@ export const veri = {
     {
      "kicker": "Passwords",
      "ad": "BVS Pass",
-     "metin": "Strong passwords made on your device.",
+     "metin": "Strong passwords made on your own device: short, long or easy to read aloud. Nothing is stored, nothing is sent.",
      "durum": "live",
      "href": "https://play.google.com/store/apps/details?id=com.bvsmedya.pass",
      "etiket": "Google Play →",
@@ -166,7 +176,7 @@ export const veri = {
     {
      "kicker": "Links",
      "ad": "bvsly",
-     "metin": "Links, QR codes and files, sent safely.",
+     "metin": "Short links that never change, a QR code for every link, large files sent with an expiring link, shared boxes and notebooks.",
      "durum": "live",
      "href": "https://play.google.com/store/apps/details?id=com.bvsmedya.bvsly",
      "etiket": "Google Play →",
@@ -176,7 +186,7 @@ export const veri = {
     {
      "kicker": "Health",
      "ad": "BVS Octa",
-     "metin": "Daily habits: short exercises, breathing, water and step reminders.",
+     "metin": "Daily habits in one place: short exercises, breathing, water and step reminders.",
      "durum": "live",
      "href": "https://play.google.com/store/apps/details?id=com.bvsmedya.octa",
      "etiket": "Google Play →",
@@ -186,7 +196,7 @@ export const veri = {
     {
      "kicker": "Exercise",
      "ad": "BVS Spine",
-     "metin": "Back and neck exercise videos to follow at home.",
+     "metin": "Short back and neck exercise videos from a spine surgeon, to follow at home.",
      "durum": "live",
      "href": "https://play.google.com/store/apps/details?id=com.bvsmedya.spine",
      "etiket": "Google Play →",
@@ -196,7 +206,7 @@ export const veri = {
     {
      "kicker": "Game",
      "ad": "BVS Sky River Game",
-     "metin": "A small river flight game. Works offline.",
+     "metin": "A retro river flight game: fly up the river, refuel, dodge. Made for the phone and works offline.",
      "durum": "live",
      "href": "https://play.google.com/store/apps/details?id=com.bvsmedya.skyriver",
      "etiket": "Google Play →",
@@ -213,7 +223,7 @@ export const veri = {
     {
      "kicker": "Screenshots",
      "ad": "BVS Capture",
-     "metin": "Full-page screenshots in one click.",
+     "metin": "Save a whole web page, top to bottom, as one PNG or PDF. Shortcut Alt+Shift+S. Nothing leaves your browser.",
      "durum": "live",
      "href": "https://chromewebstore.google.com/detail/lmmhpdmkjoafkembgafmdfdplhliohpg",
      "etiket": "Add to Chrome →",
@@ -223,7 +233,7 @@ export const veri = {
     {
      "kicker": "Notes",
      "ad": "BVS Notes",
-     "metin": "Quick notes that sync to your Google Drive.",
+     "metin": "Quick notes from the Chrome toolbar, with folders, colour labels and search. Kept in your own Google Drive.",
      "durum": "live",
      "href": "https://chromewebstore.google.com/detail/hkalghnddgcgmhgekihjfcknhehdgkpm",
      "etiket": "Add to Chrome →",
@@ -233,7 +243,7 @@ export const veri = {
     {
      "kicker": "Medical codes",
      "ad": "BVS ICD-10",
-     "metin": "ICD-10 codes in your browser. A code reference only.",
+     "metin": "14,521 ICD-10 codes in Turkish and English. Search by code, diagnosis or everyday words. Works offline.",
      "durum": "live",
      "href": "https://chromewebstore.google.com/detail/dibahpoiognccekphapipjjjfpbkllpe",
      "etiket": "Add to Chrome →",
@@ -250,17 +260,17 @@ export const veri = {
     {
      "kicker": "Imaging · Windows",
      "ad": "SpineYOYO Viewer",
-     "metin": "The DICOM viewer as a Windows 10 and 11 program.",
+     "metin": "The same DICOM viewer as a Windows 10 and 11 program, for computers without internet.",
      "durum": "live",
      "href": "https://spineyoyo.com/en/viewer/",
      "etiket": "Download →",
      "ikon": "viewer",
-     "magaza": "v0.1.0 · Not for diagnosis · Mac version coming"
+     "magaza": "Not for diagnosis · Mac version coming"
     },
     {
      "kicker": "Notes · Defter",
      "ad": "Notebook",
-     "metin": "A small, quiet reader for Markdown files. No setup, no dependencies.",
+     "metin": "Defter: a small, quiet reader for Markdown notes. Open a folder and read your notes like a book. No setup, no account.",
      "durum": "build",
      "href": "#programs",
      "etiket": "Coming soon",
@@ -312,8 +322,8 @@ export const veri = {
   },
   {
    "no": "P-003",
-   "ad": "3D Anatomy",
-   "metin": "Interactive 3D spine",
+   "ad": "3D Neurosurgery",
+   "metin": "Free 3D models and animations for brain and spine surgery",
    "durum": "live"
   },
   {
@@ -417,6 +427,18 @@ export const veri = {
    "ad": "BVS Prompter",
    "metin": "A camera teleprompter that follows your voice",
    "durum": "build"
+  },
+  {
+   "no": "P-021",
+   "ad": "SpineAim",
+   "metin": "C1 screw placement simulator on a 3D vertebra",
+   "durum": "live"
+  },
+  {
+   "no": "P-022",
+   "ad": "SpineYOYO ZIMM",
+   "metin": "Spine measurement from a pasted PACS screen",
+   "durum": "build"
   }
  ],
  "gunluk": [
@@ -505,42 +527,15 @@ export const veri = {
    "yakinda": null
   },
   {
-   "id": "viewer",
-   "ikon": "viewer",
-   "ad": "SpineYOYO Viewer",
-   "etiket": "Medical imaging",
-   "cumle": "A full DICOM viewer that runs in your browser. Open source.",
-   "maddeler": [
-    "Opens CT, MR, X-ray and ultrasound: a file, a folder, a zip or the CD a patient brings.",
-    "Measure Cobb angle, length and angle, and export the measurements as CSV.",
-    "Slices, MPR and 3D bone views.",
-    "Images never leave your computer. No sign-up, no install.",
-    "MIT licence. For education, research and measurement, not for diagnosis."
-   ],
-   "rozetler": [
-    {
-     "tur": "web",
-     "url": "https://viewer.spineyoyo.com"
-    },
-    {
-     "tur": "windows",
-     "url": "https://spineyoyo.com/en/viewer/"
-    },
-    {
-     "tur": "github",
-     "url": "https://github.com/openbvs/spineyoyo-viewer"
-    }
-   ],
-   "yakinda": "Mac version coming soon"
-  },
-  {
    "id": "pass",
    "ikon": "pass",
    "ad": "BVS Pass",
    "etiket": "Passwords",
    "cumle": "Strong passwords, made on your own device.",
    "maddeler": [
-    "Short, long or easy-to-read passwords.",
+    "Short (10), long (24) or readable (3 groups of 6) passwords.",
+    "Choose letters, digits and symbols; avoid look-alikes such as 0 and O.",
+    "Show it as a QR code to move it to the phone next to you.",
     "Nothing is stored and nothing is sent."
    ],
    "rozetler": [
@@ -566,8 +561,11 @@ export const veri = {
    "etiket": "Safety",
    "cumle": "See where a QR code leads before you open it.",
    "maddeler": [
-    "Shows the real destination first, then you decide.",
-    "Warns about subscription and payment traps."
+    "Shows the real destination first, then you decide. Nothing opens by itself.",
+    "Follows the redirects without opening the page.",
+    "Warns about subscription and payment traps.",
+    "Several codes in view? Tap the one you want; zoom with two fingers.",
+    "The camera reads only on your device."
    ],
    "rozetler": [
     {
@@ -590,11 +588,14 @@ export const veri = {
    "ikon": "bvsly",
    "ad": "bvsly",
    "etiket": "Links",
-   "cumle": "Short links, QR codes and file sharing.",
+   "cumle": "Links and files, sent safely. One account for sending, note-taking and sharing.",
    "maddeler": [
-    "Short links that never change, safe to print and to put in a QR code.",
-    "QR codes for every link.",
-    "Send files safely."
+    "Short links that never change: safe to print and to put in a QR code.",
+    "A QR code for every link.",
+    "Send large files with an expiring link, or ask someone to send you a file.",
+    "Shared boxes for congress and team files.",
+    "Notebooks: collect links and files topic by topic on one page.",
+    "Harmful links are stopped at the door."
    ],
    "rozetler": [
     {
@@ -617,16 +618,17 @@ export const veri = {
    "ikon": "voice",
    "ad": "BVS Voice",
    "etiket": "Live translation",
-   "cumle": "Real-time voice translation for congresses and live events, in 70 languages.",
+   "cumle": "Live voice translation for consultations, lectures and congresses.",
    "maddeler": [
-    "The speaker talks; the audience follows in their own language.",
-    "70 languages.",
-    "Runs in the browser."
+    "Open a room, share one link; everyone listens in their own language.",
+    "No app and no booths: it runs in the browser.",
+    "Doctor and patient, teacher and student, speaker and audience.",
+    "You pay only for the minutes you use."
    ],
    "rozetler": [
     {
      "tur": "web",
-     "url": "https://bvsvoice.com"
+     "url": "https://bvsvoice.com/en"
     }
    ],
    "yakinda": "iPhone and Android apps coming soon"
@@ -639,8 +641,8 @@ export const veri = {
    "cumle": "A retro river flight game. Fly up the river, refuel, dodge.",
    "maddeler": [
     "Classic arcade feel, made for the phone.",
-    "Works offline.",
-    "Play in the browser or install it."
+    "Works offline, no account.",
+    "In the browser, on iPhone and on Android."
    ],
    "rozetler": [
     {
@@ -665,8 +667,9 @@ export const veri = {
    "etiket": "Daily health",
    "cumle": "Daily habits in one place.",
    "maddeler": [
-    "Short exercises and breathing.",
-    "Water and step reminders."
+    "Short exercise and breathing sessions.",
+    "Water and step reminders.",
+    "From BVS Doctors."
    ],
    "rozetler": [
     {
@@ -683,8 +686,9 @@ export const veri = {
    "etiket": "Exercise",
    "cumle": "Simple back and neck exercise videos to follow at home.",
    "maddeler": [
-    "Short videos you can follow at home.",
-    "For everyday back and neck care."
+    "Short exercise videos you can follow at home.",
+    "For everyday back and neck care.",
+    "From a spine surgeon’s practice."
    ],
    "rozetler": [
     {
@@ -699,19 +703,22 @@ export const veri = {
    "yakinda": null
   },
   {
-   "id": "anatomy",
-   "ikon": "anatomy",
-   "ad": "3D Anatomy",
-   "etiket": "Learning",
-   "cumle": "An interactive 3D spine for students and curious patients.",
+   "id": "3dn",
+   "ikon": "3dn",
+   "ad": "3D Neurosurgery",
+   "etiket": "3D teaching",
+   "cumle": "A free 3D resource for brain and spine surgery, built from real anatomy and checked by a surgeon.",
    "maddeler": [
-    "Turn, zoom and explore the spine in 3D.",
-    "Runs in the browser."
+    "3D models built from open anatomy data, by measurement.",
+    "Short animations of 20 to 50 seconds: entry point, angle, depth, the nearby vessel and nerve.",
+    "Learning objectives for every work.",
+    "Free to download and use in teaching and talks: media CC BY-SA 4.0, text CC BY 4.0.",
+    "In English at 3dneurosurgery.org, in Turkish at beyincerrahi.org."
    ],
    "rozetler": [
     {
      "tur": "web",
-     "url": "https://3d.drozguraksan.com"
+     "url": "https://3dneurosurgery.org"
     }
    ],
    "yakinda": null
@@ -746,5 +753,80 @@ export const veri = {
   "chrome": "Chrome Web Store",
   "windows": "Download for Windows",
   "github": "Code on GitHub"
- }
+ },
+ "onecikan": [
+  {
+   "id": "spineaim",
+   "ikon": "spineaim",
+   "ad": "SpineAim",
+   "etiket": "Screw placement simulator",
+   "cumle": "Practise upper neck screw placement on a 3D model built from real anatomy, then see how close you came to the reference technique.",
+   "maddeler": [
+    "Place a C1 lateral mass screw on the 3D vertebra, from any angle.",
+    "Your screw is graded against the reference technique: Hu grade and Gertzbein-Robbins class.",
+    "Shows the safety margin to the vertebral artery, in millimetres.",
+    "Runs in the browser, free, no sign-up. For training, not for planning a real operation."
+   ],
+   "durum": "live",
+   "rozetler": [
+    {
+     "tur": "web",
+     "url": "https://spinecos.com/spineaim/index.html?lang=en"
+    }
+   ],
+   "yakinda": "C2 and lumbar levels coming"
+  },
+  {
+   "id": "viewer",
+   "ikon": "viewer",
+   "ad": "SpineYOYO Viewer",
+   "etiket": "DICOM viewer",
+   "cumle": "A full DICOM viewer in your browser. Open the CD a patient brings, a folder or a zip, and the images never leave your computer.",
+   "maddeler": [
+    "CT, MR, X-ray and ultrasound: a file, a folder, a zip or a hospital CD.",
+    "Cobb angle, length and angle measurements; export them as CSV.",
+    "Slices, MPR and 3D bone views.",
+    "Built to run on low-end hospital computers, not only on new ones.",
+    "Open source (MIT). For education, research and measurement, not for diagnosis."
+   ],
+   "durum": "live",
+   "rozetler": [
+    {
+     "tur": "web",
+     "url": "https://viewer.spineyoyo.com"
+    },
+    {
+     "tur": "windows",
+     "url": "https://spineyoyo.com/en/viewer/"
+    },
+    {
+     "tur": "github",
+     "url": "https://github.com/openbvs/spineyoyo-viewer"
+    }
+   ],
+   "yakinda": "Mac version and Microsoft Store coming"
+  },
+  {
+   "id": "zimm",
+   "ikon": "zimm",
+   "ad": "SpineYOYO ZIMM",
+   "etiket": "Spine measurement",
+   "cumle": "Paste your PACS screen and measure the spine: Cobb angle, end vertebrae and sagittal alignment, in the browser.",
+   "maddeler": [
+    "Print Screen, then Ctrl+V: the screen is cropped and the patient name area can be blacked out.",
+    "Cobb angle with an end-vertebra check; sagittal alignment measurements.",
+    "Angles directly, millimetres after calibration.",
+    "The image stays on your computer; nothing is sent to a server.",
+    "For physicians first, by invitation. For education and research; it does not replace clinical judgement."
+   ],
+   "durum": "build",
+   "rozetler": [
+    {
+     "tur": "web",
+     "url": "https://spineyoyo.com/en/zimm/"
+    }
+   ],
+   "yakinda": "Coming soon · invite only"
+  }
+ ]
 } as const;

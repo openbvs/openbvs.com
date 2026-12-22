@@ -28,9 +28,9 @@ export default function Home() {
             <h1 className="display">Free programs, made at a doctor’s desk.</h1>
             <p className="lede">Tools for medicine and everyday work. Every program here is free.</p>
             <div className="cta">
-              <a className="btn" href="#apps">See the programs</a>
+              <a className="btn" href="#ai">See the programs</a>
               <a className="btn ghost" href="#story">Our story</a>
-              <a className="btn ghost" href="https://github.com/openbvs" rel="noopener">Code on GitHub</a>
+              <a className="btn ghost" href="https://github.com/openbvs" target="_blank" rel="noopener noreferrer">Code on GitHub</a>
             </div>
           </div></div></div>
         </div>
@@ -49,6 +49,15 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="section ai-band" id="ai">
+          <div className="wrap">
+            <span className="eyebrow">Our main work</span>
+            <h2 className="h2">AI-supported spine tools.</h2>
+            <p className="sub">Three tools for spine surgery: practise a screw, open the images, measure the spine. Built at a neurosurgeon’s desk; for education, research and measurement, not for diagnosis.</p>
+            <div className="progs ai-progs">{veri.onecikan.map((p) => <Program key={p.id} p={p} ai />)}</div>
+          </div>
+        </section>
+
         <section className="section band" id="apps">
           <div className="wrap">
             <span className="eyebrow">Programs</span>
@@ -62,7 +71,7 @@ export default function Home() {
           <div className="wrap">
             <span className="eyebrow">Get the apps</span>
             <h2 className="h2">Where to get them.</h2>
-            <p className="sub" style={{ fontSize: 14, maxWidth: 'none' }}>Live: use it today. Building: works, not public yet. Seed: still an idea. Code: <a href="https://github.com/openbvs" rel="noopener">github.com/openbvs</a>.</p>
+            <p className="sub" style={{ fontSize: 14, maxWidth: 'none' }}>Live: use it today. Building: works, not public yet. Seed: still an idea. Code: <a href="https://github.com/openbvs" target="_blank" rel="noopener noreferrer">github.com/openbvs</a>.</p>
             <nav className="knav" aria-label="Where to get them">{veri.kanallar.map((k) => <a key={k.id} href={`#${k.id}`}>{k.baslik}</a>)}</nav>
             {veri.kanallar.map((k) => (
               <div className="kanal" id={k.id} key={k.id}>

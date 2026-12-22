@@ -11,7 +11,7 @@ function Magaza({ m }: { m: string }) {
       {parcalar.map((p, i) => (
         <span key={p}>
           {i > 0 && ' · '}
-          {p.startsWith('GH:') ? <a href={`https://github.com/openbvs/${p.slice(3)}`} rel="noopener">Code on GitHub ↗</a> : p}
+          {p.startsWith('GH:') ? <a href={`https://github.com/openbvs/${p.slice(3)}`} target="_blank" rel="noopener noreferrer">Code on GitHub ↗</a> : p}
         </span>
       ))}
     </span>
@@ -21,7 +21,7 @@ function Magaza({ m }: { m: string }) {
 export function Kart({ k }: { k: K }) {
   let cls = (k.durum as string) === 'seed' ? 'card seed' : 'card';
   if (k.href.includes('github.com')) cls += ' gh';
-  const dis = k.href.startsWith('http') ? 'noopener' : undefined;
+  const dis = k.href.startsWith('http');
   return (
     <div className={cls}>
       <div className="txt">
@@ -33,7 +33,7 @@ export function Kart({ k }: { k: K }) {
         ) : (<><span className="kicker">{k.kicker}</span><h3>{k.ad}</h3></>)}
         <p>{k.metin}</p>
       </div>
-      <div className="foot"><Chip durum={k.durum} /><a href={k.href} rel={dis}>{k.etiket}</a></div>
+      <div className="foot"><Chip durum={k.durum} /><a href={k.href} target={dis ? '_blank' : undefined} rel={dis ? 'noopener noreferrer' : undefined}>{k.etiket}</a></div>
       {k.magaza && <Magaza m={k.magaza} />}
     </div>
   );

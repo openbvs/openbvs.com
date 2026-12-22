@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react';
 
 const baglantilar = [
-  ['#story', 'Our story'], ['#apps', 'Programs'], ['#featured', 'Get the apps'], ['#programs', 'All'],
+  ['#story', 'Our story'], ['#ai', 'AI tools'], ['#apps', 'Programs'], ['#featured', 'Get the apps'], ['#programs', 'All'],
   ['#log', 'Log'], ['#about', 'About'], ['https://github.com/openbvs', 'GitHub'],
 ] as const;
 
@@ -22,7 +22,7 @@ export default function Menu() {
       </button>
       <nav className={acik ? 'nav open' : 'nav'} id="nav" aria-label="Sections">
         {baglantilar.map(([h, ad]) => (
-          <a key={h} href={h} rel={h.startsWith('http') ? 'noopener' : undefined} onClick={() => setAcik(false)}>{ad}</a>
+          <a key={h} href={h} target={h.startsWith('http') ? '_blank' : undefined} rel={h.startsWith('http') ? 'noopener noreferrer' : undefined} onClick={() => setAcik(false)}>{ad}</a>
         ))}
       </nav>
     </>
