@@ -56,6 +56,7 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:11px 22px;border-radius:6px;font-size:15px;font-weight:600;background:var(--sea);color:#fff;border:1px solid transparent}.btn:hover{background:var(--sea-ink);color:#fff;text-decoration:none}
 .btn.ghost{background:transparent;color:var(--on-night);border-color:var(--night-line)}.btn.ghost:hover{background:var(--night-2)}
 .mark{justify-self:start;width:min(100%,340px)}.mark img{width:100%;display:block}
+.kanal{margin-top:34px}.kanal-bas{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:8px}.h3k{font-size:24px;line-height:1.2}.kanal-alt{font-size:14px;color:var(--ink-3)}.kanal .grid{margin-top:14px}.knav{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.knav a{font-size:14px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
 .section{padding:88px 0}.section.first{padding:20px 0 56px}.section.first .grid{margin-top:14px}.band{background:var(--paper-2)}
 .h2{font-size:clamp(28px,3.2vw,40px);line-height:1.12;margin:14px 0 14px}
 .sub{font-size:18px;color:var(--ink-2);max-width:60ch}
@@ -107,14 +108,14 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 <div class="top">
 <a class="brand" href="#top"><img src="/openbvs-sea.svg" alt="openbvs seahorse mark" width="38" height="38"><span><span class="o">open</span><b>bvs</b></span></a>
 <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-<nav class="nav" id="nav" aria-label="Sections"><a href="#featured">Featured</a><a href="#programs">Programs</a><a href="#log">Log</a><a href="#about">About</a><a href="https://github.com/openbvs" rel="noopener">GitHub ★</a></nav>
+<nav class="nav" id="nav" aria-label="Sections"><a href="#featured">Get the apps</a><a href="#programs">Programs</a><a href="#log">Log</a><a href="#about">About</a><a href="https://github.com/openbvs" rel="noopener">GitHub</a></nav>
 </div>
 <div class="hero"><div class="hero-in">
 <div>
 <span class="eyebrow">openbvs &middot; programs from BVS</span>
 <h1 class="display">The programs we build.</h1>
 <p class="lede">What exists, what is being built, and what is still only an idea.</p>
-<div class="cta"><a class="btn" href="#featured">See the programs</a><a class="btn ghost" href="https://github.com/openbvs" rel="noopener">★ Star us on GitHub</a></div>
+<div class="cta"><a class="btn" href="#featured">See the programs</a><a class="btn ghost" href="https://github.com/openbvs" rel="noopener">Code on GitHub</a></div>
 </div>
 </div></div>
 </div>
@@ -123,9 +124,8 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 <section class="section first" id="featured">
 <div class="wrap">
 <p class="sub" style="font-size:14px;max-width:none">Live: use it today. Building: works, not public yet. Seed: still an idea. Code: <a href="https://github.com/openbvs" rel="noopener">github.com/openbvs</a>.</p>
-<div class="grid">
+<nav class="knav" aria-label="Where to get them">{{KNAV}}</nav>
 {{CARDS}}
-</div>
 </div>
 </section>
 <section class="section band" id="programs">
