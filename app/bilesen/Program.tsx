@@ -1,5 +1,6 @@
 import { veri } from '@/lib/veri';
-import { Logo } from './Logo';
+
+const ROZET: Record<string, string> = { web: 'web.svg', apple: 'app-store.svg', play: 'google-play.png', chrome: 'chrome-web-store.png', windows: 'windows.svg', github: 'github.svg' };
 
 type P = {
   id: string; ikon: string; ad: string; etiket: string; cumle: string;
@@ -23,8 +24,8 @@ export function Program({ p, ai = false }: { p: P; ai?: boolean }) {
       {p.yakinda && <span className="yakinda">{p.yakinda}</span>}
       <div className="rozetler">
         {p.rozetler.map((r) => (
-          <a key={r.tur} className={`rozet r-${r.tur}`} href={r.url} target="_blank" rel="noopener noreferrer" aria-label={`${p.ad}: ${veri.rozetAd[r.tur as keyof typeof veri.rozetAd]} (opens in a new tab)`}>
-            <Logo tur={r.tur as keyof typeof veri.svg} /><span>{veri.rozetAd[r.tur as keyof typeof veri.rozetAd]}</span>
+          <a key={r.tur} className={`rozet-img r-${r.tur}`} href={r.url} target="_blank" rel="noopener noreferrer" aria-label={`${p.ad}: ${veri.rozetAd[r.tur as keyof typeof veri.rozetAd]} (opens in a new tab)`}>
+            <img src={`/badges/${ROZET[r.tur]}`} alt="" height={40} loading="lazy" />
           </a>
         ))}
       </div>

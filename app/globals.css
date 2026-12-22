@@ -104,3 +104,7 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 @media (max-width:860px){.magaza-rozet{flex-direction:row;flex-wrap:wrap}.magaza-bas{width:100%}.magaza-rozet img{height:44px}}
 .magaza-rozet img{height:auto;width:200px}
 @media (max-width:860px){.magaza-rozet img{width:150px;height:auto}}
+
+/* 22 Ara 2026 · kart tuşları = resmî rozetler, tek boy, tek hiza (Hocam) */
+.prog .rozetler{gap:10px;align-items:center}
+.rozet-img{display:block;line-height:0;border-radius:8px}.rozet-img img{height:44px;width:auto;display:block}.rozet-img:hover{opacity:.82}.rozet-img:focus-visible{outline:3px solid var(--sea-ink);outline-offset:2px}
