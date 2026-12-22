@@ -25,8 +25,8 @@ export default function Home() {
           </div>
           <div className="hero"><div className="hero-in"><div>
             <span className="eyebrow">openbvs · programs from BVS</span>
-            <h1 className="display">Free programs, made at a doctor’s desk.</h1>
-            <p className="lede">Tools for medicine and everyday work. Every program here is free.</p>
+            <h1 className="display">Useful software, for everyone.</h1>
+            <p className="lede">Imaging and spine tools, everyday utilities and games. Most programs are free; some are open source.</p>
             <div className="cta">
               <a className="btn" href="#ai">See the programs</a>
               <a className="btn ghost" href="#story">Our story</a>
@@ -39,11 +39,11 @@ export default function Home() {
         <section className="section story" id="story">
           <div className="wrap story-in">
             <span className="eyebrow">Our story</span>
-            <h2 className="h2">Built at a surgeon’s desk, then given away.</h2>
+            <h2 className="h2">Small programs that do one job well.</h2>
             <div className="story-txt">
-              <p>openbvs began inside a neurosurgery practice. For years the daily desk work was done by hand: looking up ICD-10 codes one at a time, saving web pages, keeping notes, opening the CD a patient brought in.</p>
-              <p>So we started writing small programs for our own desk. When a program proved itself in daily use, we cleaned it up and made it free for everyone: doctors, nurses, students and anyone else who needs it.</p>
-              <p>Every program on this page is free. The ones that handle health information keep it on your own device. Some are already open source on GitHub, and more will follow.</p>
+              <p>openbvs makes programs that each solve one real problem: a DICOM viewer that runs in the browser, a QR scanner that shows where a code leads before it opens, a password generator that never sends anything, a retro flight game.</p>
+              <p>Every program is used every day before it is released. When it holds up, we clean it up and publish it on the web, in the app stores and on GitHub.</p>
+              <p>Most programs are free. The ones that handle personal or health information keep it on your own device. Some are already open source on GitHub, and more will follow.</p>
               <p className="imza">The BVS team · BVS Doctors Ltd, London</p>
             </div>
           </div>
@@ -53,7 +53,7 @@ export default function Home() {
           <div className="wrap">
             <span className="eyebrow">Our main work</span>
             <h2 className="h2">AI-supported spine tools.</h2>
-            <p className="sub">Three tools for spine surgery: practise a screw, open the images, measure the spine. Built at a neurosurgeon’s desk; for education, research and measurement, not for diagnosis.</p>
+            <p className="sub">Three tools for spine imaging and training: practise a screw, open the images, measure the spine. For education, research and measurement, not for diagnosis.</p>
             <div className="progs ai-progs">{veri.onecikan.map((p) => <Program key={p.id} p={p} ai />)}</div>
           </div>
         </section>
@@ -62,7 +62,7 @@ export default function Home() {
           <div className="wrap">
             <span className="eyebrow">Programs</span>
             <h2 className="h2">What each program does.</h2>
-            <p className="sub">All free. Pick a program, then the place to get it.</p>
+            <p className="sub">Pick a program, then the place to get it.</p>
             <div className="progs">{veri.programlar.map((p) => <Program key={p.id} p={p} />)}</div>
           </div>
         </section>

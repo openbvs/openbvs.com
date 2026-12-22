@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 
 const baslik = 'openbvs — free programs from BVS';
-const aciklama = 'Free programs made at a doctor’s desk: ICD-10, screen capture, notes, a DICOM viewer and more.';
+const aciklama = 'Software for work, health and play: a DICOM viewer, spine tools, ICD-10, screen capture, notes, games and more.';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://openbvs.com'),

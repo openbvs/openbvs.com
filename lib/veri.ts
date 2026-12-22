@@ -129,7 +129,7 @@ export const veri = {
     {
      "kicker": "Exercise",
      "ad": "BVS Spine",
-     "metin": "Short back and neck exercise videos from a spine surgeon, to follow at home.",
+     "metin": "Short back and neck exercise videos to follow at home.",
      "durum": "live",
      "href": "https://apps.apple.com/app/id6821702822",
      "etiket": "App Store →",
@@ -196,7 +196,7 @@ export const veri = {
     {
      "kicker": "Exercise",
      "ad": "BVS Spine",
-     "metin": "Short back and neck exercise videos from a spine surgeon, to follow at home.",
+     "metin": "Short back and neck exercise videos to follow at home.",
      "durum": "live",
      "href": "https://play.google.com/store/apps/details?id=com.bvsmedya.spine",
      "etiket": "Google Play →",
@@ -687,8 +687,7 @@ export const veri = {
    "cumle": "Simple back and neck exercise videos to follow at home.",
    "maddeler": [
     "Short exercise videos you can follow at home.",
-    "For everyday back and neck care.",
-    "From a spine surgeon’s practice."
+    "For everyday back and neck care."
    ],
    "rozetler": [
     {
@@ -707,7 +706,7 @@ export const veri = {
    "ikon": "3dn",
    "ad": "3D Neurosurgery",
    "etiket": "3D teaching",
-   "cumle": "A free 3D resource for brain and spine surgery, built from real anatomy and checked by a surgeon.",
+   "cumle": "A free 3D resource for brain and spine surgery, built from real anatomy, by measurement.",
    "maddeler": [
     "3D models built from open anatomy data, by measurement.",
     "Short animations of 20 to 50 seconds: entry point, angle, depth, the nearby vessel and nerve.",
