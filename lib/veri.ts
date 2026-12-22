@@ -265,7 +265,7 @@ export const veri = {
      "href": "https://spineyoyo.com/en/viewer/",
      "etiket": "Download →",
      "ikon": "viewer",
-     "magaza": "Not for diagnosis · Windows only for now"
+     "magaza": "Not for diagnosis"
     },
     {
      "kicker": "Notes",
@@ -455,7 +455,7 @@ export const veri = {
      "url": "https://chromewebstore.google.com/detail/dibahpoiognccekphapipjjjfpbkllpe"
     }
    ],
-   "yakinda": "Chrome only for now"
+   "yakinda": null
   },
   {
    "id": "capture",
@@ -603,7 +603,7 @@ export const veri = {
      "url": "https://bvsvoice.com/en"
     }
    ],
-   "yakinda": "Web only for now"
+   "yakinda": null
   },
   {
    "id": "skyriver",
@@ -648,7 +648,7 @@ export const veri = {
      "url": "https://play.google.com/store/apps/details?id=com.bvsmedya.octa"
     }
    ],
-   "yakinda": "Android only for now"
+   "yakinda": null
   },
   {
    "id": "spine",
@@ -744,7 +744,7 @@ export const veri = {
      "url": "https://spinecos.com/spineaim/index.html?lang=en"
     }
    ],
-   "yakinda": "C1 only for now"
+   "yakinda": null
   },
   {
    "id": "viewer",
@@ -774,7 +774,7 @@ export const veri = {
      "url": "https://github.com/openbvs/spineyoyo-viewer"
     }
    ],
-   "yakinda": "Web and Windows for now"
+   "yakinda": null
   },
   {
    "id": "zimm",
