@@ -20,7 +20,7 @@ export default function Home() {
       <header className="night" id="top">
         <div className="wrap">
           <div className="top">
-            <a className="brand" href="#top"><img src="/openbvs-sea.svg" alt="openbvs seahorse mark" width={38} height={38} /><span><span className="o">open</span><b>bvs</b></span></a>
+            <a className="brand" href="#top"><img src="/openbvs-sea.svg" alt="" width={38} height={38} /><span><span className="o">open</span><b>bvs</b></span></a>
             <Menu />
           </div>
           <div className="hero"><div className="hero-in"><div>
@@ -63,9 +63,8 @@ export default function Home() {
           <div className="wrap">
             <span className="eyebrow">Programs</span>
             <h2 className="h2">All programs.</h2>
-            <p className="sub">What we make, and how far along each one is. Anything that touches patients, families or private data is not listed here.</p>
+            <p className="sub">What we make, and how far along each one is.</p>
             <Liste />
-            <p className="note">Sample list. The full registry will follow.</p>
           </div>
         </section>
 
@@ -105,8 +104,8 @@ export default function Home() {
             <h2 className="h2">Small programs that do one job well.</h2>
             <div className="story-txt">
               <p>openbvs makes programs that each solve one real problem: a DICOM viewer that runs in the browser, a QR scanner that shows where a code leads before it opens, a password generator that never sends anything, a retro flight game.</p>
-              <p>Every program is used every day before it is released. When it holds up, we clean it up and publish it on the web, in the app stores and on GitHub.</p>
-              <p>Most programs are free. The ones that handle personal or health information keep it on your own device. Some are already open source on GitHub, and more will follow.</p>
+              <p>Every program is tested in daily use before it is released. When it holds up, we clean it up and publish it on the web, in the app stores and on GitHub.</p>
+              <p>Many programs are free; some professional tools are paid. The ones that handle personal or health information keep it on your own device. Some are open source on GitHub.</p>
               <p className="imza">The BVS team · BVS Doctors Ltd, London</p>
             </div>
           </div>
@@ -116,11 +115,11 @@ export default function Home() {
         <div className="wrap">
           <div className="foot-in">
             <div>
-              <img className="big" src="/openbvs-sea.svg" alt="openbvs seahorse mark" width={150} height={150} />
+              <img className="big" src="/openbvs-sea.svg" alt="" width={150} height={150} />
               <Imza />
               <a className="contact" href="mailto:hello@openbvs.com">hello@openbvs.com</a>
             </div>
-            <p>Nothing here is medical advice. Clinical products live under their own brands, such as <a href="https://bvsdoctors.uk" rel="noopener">BVS Doctors</a>.</p>
+            <p>Nothing here is medical advice. Medical tools on this page are for education, research and measurement, not for diagnosis. Clinical services live under their own brands, such as <a href="https://bvsdoctors.uk" target="_blank" rel="noopener noreferrer">BVS Doctors</a>.</p>
           </div>
           <nav className="flinks" aria-label="Legal">{hukuk.map(([a, b]) => <a key={a} href={`/legal/${a}`}>{b}</a>)}</nav>
           <p className="coline">© 2026 BVS Doctors Ltd. openbvs is operated by BVS Doctors Ltd, registered in England and Wales (Company No. 16987192). Registered office: 71-75 Shelton Street, London, WC2H 9JQ, United Kingdom.</p>

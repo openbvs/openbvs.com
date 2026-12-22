@@ -82,3 +82,15 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 .prog.ai .prog-bas img{width:76px;height:76px;border-radius:18px}
 .ai-rozet{display:table;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:var(--sea);color:#fff;border-radius:999px;padding:3px 10px;margin-bottom:6px}
 @media (prefers-reduced-motion:reduce){.card,.prog{transition:none}.card:hover,.prog:hover{transform:none}}
+
+/* 22 Ara 2026 · hakem önerileri: kontrast (AA), dar ekran taşması, kesilen kart metni */
+.btn{background:var(--sea-ink)}.btn:hover{background:var(--ink)}
+.ai-rozet{background:var(--sea-ink)}
+.rozet:hover{background:var(--sea-ink)}
+.band .kicker,.band .note,.band .count,.ai-band .kicker{color:var(--ink-2)}
+.progs{grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr))}
+.ai-progs{grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr))}
+.card p{-webkit-line-clamp:unset;display:block;overflow:visible}
+.card .store{white-space:normal}
+.prog>.yakinda{align-self:flex-start;min-height:36px}
+.prog .rozetler{margin-top:auto}

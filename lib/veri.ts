@@ -218,7 +218,7 @@ export const veri = {
   {
    "id": "chrome",
    "baslik": "Chrome Web Store",
-   "alt": "Free extensions for Chrome.",
+   "alt": "Extensions for Chrome.",
    "kartlar": [
     {
      "kicker": "Screenshots",
@@ -265,15 +265,15 @@ export const veri = {
      "href": "https://spineyoyo.com/en/viewer/",
      "etiket": "Download →",
      "ikon": "viewer",
-     "magaza": "Not for diagnosis · Mac version coming"
+     "magaza": "Not for diagnosis · Windows only for now"
     },
     {
-     "kicker": "Notes · Defter",
+     "kicker": "Notes",
      "ad": "Notebook",
-     "metin": "Defter: a small, quiet reader for Markdown notes. Open a folder and read your notes like a book. No setup, no account.",
+     "metin": "A small, quiet reader for Markdown notes. Open a folder and read your notes like a book. No setup, no account.",
      "durum": "build",
      "href": "#programs",
-     "etiket": "Coming soon",
+     "etiket": "In development",
      "ikon": null,
      "magaza": null
     }
@@ -335,7 +335,7 @@ export const veri = {
   {
    "no": "P-005",
    "ad": "Notebook",
-   "metin": "A quiet Markdown reader (Defter)",
+   "metin": "A quiet Markdown reader",
    "durum": "build"
   },
   {
@@ -349,18 +349,6 @@ export const veri = {
    "ad": "BVS Notes",
    "metin": "Quick notes that sync to Drive (Chrome)",
    "durum": "live"
-  },
-  {
-   "no": "P-008",
-   "ad": "GGR",
-   "metin": "A see-it, send-it routine for handing over files",
-   "durum": "build"
-  },
-  {
-   "no": "P-009",
-   "ad": "Jev",
-   "metin": "A small model that answers yes, no, or ask a human",
-   "durum": "build"
   },
   {
    "no": "P-010",
@@ -405,12 +393,6 @@ export const veri = {
    "durum": "live"
   },
   {
-   "no": "P-017",
-   "ad": "BVS ICD-10",
-   "metin": "ICD-10 codes in plain language, offline",
-   "durum": "build"
-  },
-  {
    "no": "P-018",
    "ad": "openbvs.com",
    "metin": "The source of this page, on GitHub",
@@ -418,7 +400,7 @@ export const veri = {
   },
   {
    "no": "P-019",
-   "ad": "BVS ICD-10 for Chrome",
+   "ad": "BVS ICD-10",
    "metin": "ICD-10 codes in a browser extension",
    "durum": "live"
   },
@@ -451,16 +433,6 @@ export const veri = {
    "tarih": "22 DEC 2026",
    "baslik": "openbvs is on GitHub",
    "metin": "github.com/openbvs is open. The first repository is this page itself; the programs follow one at a time."
-  },
-  {
-   "tarih": "30 SEP 2026",
-   "baslik": "A mark for openbvs",
-   "metin": "Every BVS brand has a flamingo and a seahorse twin. openbvs takes the seahorse, in turquoise, a colour no other BVS brand uses."
-  },
-  {
-   "tarih": "30 SEP 2026",
-   "baslik": "openbvs.com is registered",
-   "metin": "The address is ours. This page is the first draft of what goes there."
   }
  ],
  "programlar": [
@@ -469,10 +441,10 @@ export const veri = {
    "ikon": "icd10",
    "ad": "BVS ICD-10",
    "etiket": "Medical codes",
-   "cumle": "Find the right ICD-10 code in plain language, in Turkish or English. Built for hospital desks in Turkey, useful anywhere ICD-10 is used.",
+   "cumle": "Find the right ICD-10 code in plain language. Useful anywhere ICD-10 is used, with Turkish and English names side by side.",
    "maddeler": [
     "Search by code (M51.1 or m511) or by diagnosis name, in Turkish or English.",
-    "Everyday words work: “bel fıtığı”, “kanal daralması”. 394 lay terms and clinical abbreviations lead to the official name.",
+    "Everyday Turkish words work too, such as “bel fıtığı” (herniated disc) and “kanal daralması” (spinal stenosis). 394 lay terms and clinical abbreviations lead to the official name.",
     "Forgives typos, and copies a code with one click.",
     "14,521 codes. Turkish names from the Ministry of Health ICD-10 table, English names from the CDC ICD-10-CM list.",
     "Works offline. No account, nothing collected. A code reference, not a diagnostic tool."
@@ -483,7 +455,7 @@ export const veri = {
      "url": "https://chromewebstore.google.com/detail/dibahpoiognccekphapipjjjfpbkllpe"
     }
    ],
-   "yakinda": "iPhone and Android apps coming soon"
+   "yakinda": "Chrome only for now"
   },
   {
    "id": "capture",
@@ -631,7 +603,7 @@ export const veri = {
      "url": "https://bvsvoice.com/en"
     }
    ],
-   "yakinda": "iPhone and Android apps coming soon"
+   "yakinda": "Web only for now"
   },
   {
    "id": "skyriver",
@@ -668,8 +640,7 @@ export const veri = {
    "cumle": "Daily habits in one place.",
    "maddeler": [
     "Short exercise and breathing sessions.",
-    "Water and step reminders.",
-    "From BVS Doctors."
+    "Water and step reminders."
    ],
    "rozetler": [
     {
@@ -677,7 +648,7 @@ export const veri = {
      "url": "https://play.google.com/store/apps/details?id=com.bvsmedya.octa"
     }
    ],
-   "yakinda": "iPhone app coming soon"
+   "yakinda": "Android only for now"
   },
   {
    "id": "spine",
@@ -706,11 +677,11 @@ export const veri = {
    "ikon": "3dn",
    "ad": "3D Neurosurgery",
    "etiket": "3D teaching",
-   "cumle": "A free 3D resource for brain and spine surgery, built from real anatomy, by measurement.",
+   "cumle": "A free 3D resource for brain and spine surgery, built from real anatomical data.",
    "maddeler": [
     "3D models built from open anatomy data, by measurement.",
     "Short animations of 20 to 50 seconds: entry point, angle, depth, the nearby vessel and nerve.",
-    "Learning objectives for every work.",
+    "Learning objectives for every model and animation.",
     "Free to download and use in teaching and talks: media CC BY-SA 4.0, text CC BY 4.0.",
     "In English at 3dneurosurgery.org, in Turkish at beyincerrahi.org."
    ],
@@ -727,14 +698,14 @@ export const veri = {
    "ikon": "prompter",
    "ad": "BVS Prompter",
    "etiket": "Video",
-   "cumle": "A camera teleprompter that follows your voice. Free.",
+   "cumle": "A camera teleprompter that follows your voice.",
    "maddeler": [
     "Read your script while you record with the camera.",
     "The text moves as you speak: speech tracking runs on the device.",
     "Made for doctors, teachers and anyone who talks to a camera."
    ],
    "rozetler": [],
-   "yakinda": "Coming soon · iPhone and Android"
+   "yakinda": "In development"
   }
  ],
  "svg": {
@@ -773,7 +744,7 @@ export const veri = {
      "url": "https://spinecos.com/spineaim/index.html?lang=en"
     }
    ],
-   "yakinda": "C2 and lumbar levels coming"
+   "yakinda": "C1 only for now"
   },
   {
    "id": "viewer",
@@ -803,7 +774,7 @@ export const veri = {
      "url": "https://github.com/openbvs/spineyoyo-viewer"
     }
    ],
-   "yakinda": "Mac version and Microsoft Store coming"
+   "yakinda": "Web and Windows for now"
   },
   {
    "id": "zimm",
@@ -825,7 +796,7 @@ export const veri = {
      "url": "https://spineyoyo.com/en/zimm/"
     }
    ],
-   "yakinda": "Coming soon · invite only"
+   "yakinda": "By invitation"
   }
  ]
 } as const;

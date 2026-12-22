@@ -12,7 +12,7 @@ export default function Liste() {
     <>
       <div className="tools" role="group" aria-label="Filter programs by status">
         {suzgecler.map(([k, ad]) => (
-          <button key={k} className={f === k ? 'flt on' : 'flt'} type="button" onClick={() => setF(k)}>{ad}</button>
+          <button key={k} className={f === k ? 'flt on' : 'flt'} aria-pressed={f === k} type="button" onClick={() => setF(k)}>{ad}</button>
         ))}
         <span className="count" id="count" aria-live="polite">{gorunen.length} {gorunen.length === 1 ? 'program' : 'programs'} shown</span>
       </div>

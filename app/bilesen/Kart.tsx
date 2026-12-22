@@ -33,7 +33,7 @@ export function Kart({ k }: { k: K }) {
         ) : (<><span className="kicker">{k.kicker}</span><h3>{k.ad}</h3></>)}
         <p>{k.metin}</p>
       </div>
-      <div className="foot"><Chip durum={k.durum} /><a href={k.href} target={dis ? '_blank' : undefined} rel={dis ? 'noopener noreferrer' : undefined}>{k.etiket}</a></div>
+      <div className="foot"><Chip durum={k.durum} /><a href={k.href} target={dis ? '_blank' : undefined} rel={dis ? 'noopener noreferrer' : undefined} aria-label={dis ? `${k.ad}: ${k.etiket.replace(' →', '')} (opens in a new tab)` : undefined}>{k.etiket}</a></div>
       {k.magaza && <Magaza m={k.magaza} />}
     </div>
   );
