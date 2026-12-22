@@ -1,4 +1,4 @@
-# openbvs.com vitrin sitesi — statik (Workers Assets). Kaynak tasarım: Claude Design CD-077 (Home v04).
+# openbvs.com vitrin sitesi — Next.js statik çıktı (out/, Workers Assets). Kaynak tasarım: Claude Design CD-077 (Home v04).
 name = "openbvs"
 compatibility_date = "2026-09-30"
 
@@ -8,5 +8,5 @@ routes = [
 ]
 
 [assets]
-directory = "./public"
+directory = "./out"
 not_found_handling = "404-page"

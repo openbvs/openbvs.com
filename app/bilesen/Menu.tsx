@@ -1,0 +1,30 @@
+'use client';
+import { useEffect, useState } from 'react';
+
+const baglantilar = [
+  ['#story', 'Our story'], ['#apps', 'Programs'], ['#featured', 'Get the apps'], ['#programs', 'All'],
+  ['#log', 'Log'], ['#about', 'About'], ['https://github.com/openbvs', 'GitHub'],
+] as const;
+
+export default function Menu() {
+  const [acik, setAcik] = useState(false);
+  useEffect(() => {
+    const tus = (e: KeyboardEvent) => { if (e.key === 'Escape') setAcik(false); };
+    const boyut = () => { if (window.innerWidth > 860) setAcik(false); };
+    document.addEventListener('keydown', tus); window.addEventListener('resize', boyut);
+    return () => { document.removeEventListener('keydown', tus); window.removeEventListener('resize', boyut); };
+  }, []);
+  return (
+    <>
+      <button className="menu-btn" id="menu-btn" type="button" aria-expanded={acik} aria-controls="nav" aria-label="Menu" onClick={() => setAcik(!acik)}>
+        <svg className="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        <svg className="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+      </button>
+      <nav className={acik ? 'nav open' : 'nav'} id="nav" aria-label="Sections">
+        {baglantilar.map(([h, ad]) => (
+          <a key={h} href={h} rel={h.startsWith('http') ? 'noopener' : undefined} onClick={() => setAcik(false)}>{ad}</a>
+        ))}
+      </nav>
+    </>
+  );
+}
