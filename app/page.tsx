@@ -31,6 +31,12 @@ export default function Home() {
               <a className="btn" href="#apps">See the programs</a>
               <a className="btn ghost" href="https://github.com/openbvs" target="_blank" rel="noopener noreferrer">Code on GitHub</a>
             </div>
+          </div>
+          <div className="magaza-rozet" aria-label="Get our apps">
+            <span className="magaza-bas">Get our apps</span>
+            <a href="#app-store"><img src="/badges/app-store.svg" alt="Download on the App Store" width={180} height={60} /></a>
+            <a href="#google-play"><img src="/badges/google-play.png" alt="Get it on Google Play" width={203} height={60} /></a>
+            <a href="#chrome"><img src="/badges/chrome-web-store.png" alt="Available in the Chrome Web Store" width={206} height={58} /></a>
           </div></div></div>
         </div>
       </header>

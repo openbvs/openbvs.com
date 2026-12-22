@@ -94,3 +94,13 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 .card .store{white-space:normal}
 .prog>.yakinda{align-self:flex-start;min-height:36px}
 .prog .rozetler{margin-top:auto}
+
+/* 22 Ara 2026 · resmî mağaza rozetleri açılışın sağında (Hocam) */
+@media (min-width:861px){.hero-in{grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:48px}}
+.magaza-rozet{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.magaza-bas{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sea-lit)}
+.magaza-rozet a{display:block;line-height:0;border-radius:9px}.magaza-rozet a:hover{opacity:.85;text-decoration:none}
+.magaza-rozet img{height:56px;width:auto;display:block}
+@media (max-width:860px){.magaza-rozet{flex-direction:row;flex-wrap:wrap}.magaza-bas{width:100%}.magaza-rozet img{height:44px}}
+.magaza-rozet img{height:auto;width:200px}
+@media (max-width:860px){.magaza-rozet img{width:150px;height:auto}}
