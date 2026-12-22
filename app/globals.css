@@ -108,3 +108,9 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 /* 22 Ara 2026 · kart tuşları = resmî rozetler, tek boy, tek hiza (Hocam) */
 .prog .rozetler{gap:10px;align-items:center}
 .rozet-img{display:block;line-height:0;border-radius:8px}.rozet-img img{height:44px;width:auto;display:block}.rozet-img:hover{opacity:.82}.rozet-img:focus-visible{outline:3px solid var(--sea-ink);outline-offset:2px}
+
+/* 22 Ara 2026 · alt sıra tek satır: küçük tarayıcı işareti + App Store + Google Play (Hocam) */
+.prog .rozetler{flex-wrap:nowrap;gap:10px}
+.rozet-img img{height:40px}
+.rozet-ikon{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex:none;color:var(--ink-2);border-radius:8px}.rozet-ikon svg{width:28px;height:28px}.rozet-ikon:hover{color:var(--sea-ink)}.rozet-ikon:focus-visible{outline:3px solid var(--sea-ink);outline-offset:2px}
+@media (max-width:360px){.prog .rozetler{flex-wrap:wrap}}
