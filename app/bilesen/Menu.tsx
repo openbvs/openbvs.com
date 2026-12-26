@@ -6,7 +6,8 @@ const baglantilar = [
   ['#about', 'About'], ['#ai', 'AI tools'], ['#story', 'Our story'], ['https://github.com/openbvs', 'GitHub'],
 ] as const;
 
-export default function Menu() {
+/** kok: ana sayfa dışındaki sayfalarda '/' verilir, bağlantılar ana sayfanın bölümüne gider. */
+export default function Menu({ kok = '' }: { kok?: string }) {
   const [acik, setAcik] = useState(false);
   useEffect(() => {
     const tus = (e: KeyboardEvent) => { if (e.key === 'Escape') setAcik(false); };
@@ -23,7 +24,7 @@ export default function Menu() {
       </button>
       <nav className={acik ? 'nav open' : 'nav'} id="nav" aria-label="Sections">
         {baglantilar.map(([h, ad]) => (
-          <a key={h} href={h} target={h.startsWith('http') ? '_blank' : undefined} rel={h.startsWith('http') ? 'noopener noreferrer' : undefined} onClick={() => setAcik(false)}>{ad}</a>
+          <a key={h} href={h.startsWith('#') ? kok + h : h} target={h.startsWith('http') ? '_blank' : undefined} rel={h.startsWith('http') ? 'noopener noreferrer' : undefined} onClick={() => setAcik(false)}>{ad}</a>
         ))}
       </nav>
     </>

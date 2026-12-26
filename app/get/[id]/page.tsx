@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import { Program } from '../../bilesen/Program';
 import { paylasilir, programlar } from '@/lib/program';
+import Alt from '../../bilesen/Alt';
+import Menu from '../../bilesen/Menu';
 import Yonlendir from './Yonlendir';
 
 type S = { params: Promise<{ id: string }> };
@@ -25,9 +27,10 @@ export default async function Al({ params }: S) {
   return (
     <>
       <header className="night ust">
-        <div className="wrap"><div className="top"><a className="brand" href="/"><img src="/openbvs-sea.svg" alt="" width={38} height={38} /><span><span className="o">open</span><b>bvs</b></span></a><a className="hizli" href="/">All programs</a></div></div>
+        <div className="wrap"><div className="top"><a className="brand" href="/"><img src="/openbvs-sea.svg" alt="" width={38} height={38} /><span><span className="o">open</span><b>bvs</b></span></a><Menu kok="/" /></div></div>
       </header>
       <main className="section band al"><div className="wrap"><Program p={p} sayfa /></div></main>
+      <Alt />
       <Yonlendir rozetler={p.rozetler} />
     </>
   );

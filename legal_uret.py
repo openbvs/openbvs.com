@@ -117,24 +117,22 @@ def head(title, desc, path):
     h = re.sub(r'<meta name="twitter:description"[^>]*>', f'<meta name="twitter:description" content="{e(desc)}">', h)
     h = re.sub(r'<link rel="canonical"[^>]*>', f'<link rel="canonical" href="https://openbvs.com{path}">', h)
     return h
-TOP = '<header class="night"><div class="wrap"><div class="top"><a class="brand" href="/"><img src="/openbvs-sea.svg" alt="" width="38" height="38"><span><span class="o">open</span><b>bvs</b></span></a><a class="back" href="/" style="color:var(--on-night-2)">&larr; Back to Home</a></div></div></header>'
-FOOT = f'''<footer class="night foot-band"><div class="wrap"><div class="foot-in"><div><div class="sig" role="img" aria-label="openbvs, BVS Doctors London"><span class="so">open</span><b class="sb">bvs</b><span class="sr"></span><span class="sc">BVS Doctors London</span></div><a class="contact" href="mailto:{MAIL}">{MAIL}</a></div><p>Nothing here is medical advice. Clinical products live under their own brands, such as <a href="https://bvsdoctors.uk" target="_blank" rel="noopener noreferrer">BVS Doctors</a>.</p></div>
-<nav class="flinks" aria-label="Legal">{foot_links()}</nav>
-<p class="coline">&copy; 2026 {CO}. openbvs is operated by {CO}, registered in England and Wales (Company No. {CRN}). Registered office: {ADDR}.</p></div></footer>'''
-JSFIT = """<script>
-(function(){var s=document.querySelector('.sig');if(!s)return;function fit(){var o=s.querySelector('.so'),c=s.querySelector('.sc');var x=document.createElement('canvas').getContext('2d');var cs=getComputedStyle(c);x.font=cs.fontWeight+' 100px '+cs.fontFamily;var w1=x.measureText('BVS Doctors').width/100,sp=x.measureText(' ').width/100;c.style.fontSize=(o.getBoundingClientRect().width/(w1+sp))+'px'}(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(fit);addEventListener('resize',fit)})();
-</script>"""
+import json
+KABUK = json.load(open('ek/kabuk.json', encoding='utf-8'))  # openbvs-apps/ortak/kabuk-uret.mjs üretir
+TOP = KABUK['ust']
+FOOT = KABUK['alt']
+JSFIT = ""
 out = pathlib.Path("public/legal"); out.mkdir(parents=True, exist_ok=True)
 for slug, title, secs in PAGES:
     ver, tarih = SURUM.get(slug, (VER, UPDATED))
     toc = "".join(f'<li><a href="#s{i}">{e(h)}</a></li>' for i,(h,_) in enumerate(secs,1))
     body = "".join(f'<section id="s{i}"><h2><span>{i:02d}</span>{e(h)}</h2>' + "".join(f"<p>{e(p)}</p>" for p in ps) + "</section>" for i,(h,ps) in enumerate(secs,1))
     desc = f"{title} for openbvs.com, operated by {CO}."
-    page = (head(title, desc, f"/legal/{slug}") + "<style>" + css + EXTRA + "</style>\n</head>\n<body>\n" + TOP +
+    page = (head(title, desc, f"/legal/{slug}") + '<link rel="stylesheet" href="/kabuk.css">\n<style>' + css + EXTRA + "</style>\n</head>\n<body>\n" + TOP +
       f'<main class="legal"><div class="wrap"><span class="eyebrow">Legal</span><h1>{e(title)}</h1><div class="meta">{ver} &middot; Updated {tarih}</div><p class="lead">Official policy and legal information for {CO} services and website use.</p><nav class="toc" aria-label="On this page"><b>On this page</b><ol>{toc}</ol></nav>{body}</div></main>\n' + FOOT + "\n" + JSFIT + "\n</body>\n</html>\n")
     (out/f"{slug}.html").write_text(page, encoding="utf-8")
 items = "".join(f'<li><a href="/legal/{s}"><span>{e(t)}</span><span aria-hidden="true">&rarr;</span></a></li>' for s,t in LINKS)
-idx = (head("Legal", f"Legal pages for openbvs.com, operated by {CO}.", "/legal/") + "<style>" + css + EXTRA + "</style>\n</head>\n<body>\n" + TOP +
+idx = (head("Legal", f"Legal pages for openbvs.com, operated by {CO}.", "/legal/") + '<link rel="stylesheet" href="/kabuk.css">\n<style>' + css + EXTRA + "</style>\n</head>\n<body>\n" + TOP +
   f'<main class="legal"><div class="wrap"><span class="eyebrow">Legal</span><h1>Legal information</h1><p class="lead">Policies for openbvs.com, operated by {CO}.</p><ul class="legal-list">{items}</ul></div></main>\n' + FOOT + "\n" + JSFIT + "\n</body>\n</html>\n")
 (out/"index.html").write_text(idx, encoding="utf-8")
 # Site haritasını derleme-oncesi.mjs yazar.

@@ -1,0 +1,34 @@
+/* openbvs ortak menü ve alt bölüm. KAYNAK: openbvs-apps/ortak/kabuk.css · elle düzeltme, "node ortak/kabuk-uret.mjs" kopyalar. */
+html{scroll-padding-top:84px}
+.ob-ust,.ob-alt{background:#0A0F1D;color:#F4F6FB;font:400 15px/1.6 'IBM Plex Sans',system-ui,-apple-system,sans-serif;text-align:left;letter-spacing:0;-webkit-font-smoothing:antialiased}
+.ob-ust *,.ob-alt *{box-sizing:border-box}
+.ob-ust a,.ob-alt a{color:#B9C3D8;text-decoration:none}.ob-ust a:hover,.ob-alt a:hover{color:#fff;text-decoration:none}
+.ob-ust :focus-visible,.ob-alt :focus-visible{outline:2px solid #14B8C4;outline-offset:3px}
+.ob-ic{width:100%;max-width:1200px;margin:0 auto;padding:0 32px}
+.ob-ust{position:sticky;top:0;z-index:50;margin:0;padding:env(safe-area-inset-top) 0 0;border:0;border-bottom:1px solid rgba(160,184,230,.18)}
+.ob-sira{position:relative;display:flex;align-items:center;gap:20px;height:72px}
+.ob-ust .ob-marka{display:flex;align-items:center;gap:12px;min-height:44px;font-size:24px;line-height:1;letter-spacing:-.02em;color:#F4F6FB;white-space:nowrap}
+.ob-marka img{width:38px;height:38px;display:block}.ob-marka span span{opacity:.85}.ob-marka b{font-weight:600}
+.ob-ad{font:500 12px 'IBM Plex Mono',ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:#14B8C4;border-left:1px solid rgba(160,184,230,.3);padding-left:14px;margin-left:-4px;white-space:nowrap}
+.ob-nav{display:flex;gap:22px;margin:0 0 0 auto;padding:0;font-size:15px}.ob-nav a{display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}
+.ob-ust .ob-hizli{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px 0 10px;border:1px solid rgba(160,184,230,.18);border-radius:999px;color:#F4F6FB;white-space:nowrap}
+.ob-hizli:hover{background:#121A30}.ob-hizli img{width:24px;height:24px;border-radius:6px;display:block}
+.ob-menu{display:none;margin:0}.ob-menu summary{list-style:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid rgba(160,184,230,.18);border-radius:8px;cursor:pointer;color:#F4F6FB}
+.ob-menu summary::-webkit-details-marker{display:none}.ob-menu summary:hover{background:#121A30}.ob-menu svg{width:22px;height:22px;display:block}.ob-menu .ob-x,.ob-menu[open] .ob-c{display:none}.ob-menu[open] .ob-x{display:block}
+.ob-menu nav{position:absolute;left:-20px;right:-20px;top:100%;margin:0;padding:8px 20px 20px;display:flex;flex-direction:column;background:#0A0F1D;border-top:1px solid rgba(160,184,230,.18);border-bottom:1px solid rgba(160,184,230,.18);max-height:calc(100dvh - 73px);overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y}
+.ob-menu nav a{display:flex;align-items:center;min-height:46px;font-size:18px;border-bottom:1px solid rgba(160,184,230,.18)}.ob-menu nav a:last-child{border:0}
+.ob-alt{margin:0;padding:56px 0 calc(48px + env(safe-area-inset-bottom));border:0;border-radius:0;max-width:none;width:auto}
+.ob-alt p{margin:0;max-width:56ch;font-size:14px;color:#B9C3D8}
+.ob-orta{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-start}
+.ob-imza{display:flex;align-items:center;gap:16px;font-size:34px;line-height:1.05;letter-spacing:-.03em}.ob-imza img{width:64px;height:64px;display:block}.ob-imza small{display:block;margin-top:8px;padding-top:7px;border-top:2px solid #14B8C4;font-size:12px;letter-spacing:0;color:#B9C3D8}
+.ob-alt .ob-posta{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;font-size:15px;color:#14B8C4}
+.ob-alt p a{display:inline-block;padding:13px 2px;margin:-13px 0;color:#F4F6FB}
+.ob-yasal{display:flex;flex-wrap:wrap;gap:0 22px;margin:14px 0 0;padding:0}.ob-yasal a{display:inline-flex;align-items:center;min-height:44px;font-size:14px}
+.ob-alt .ob-sirket{margin-top:16px;max-width:none;font-size:13px}
+@media (max-width:1100px){.ob-nav{display:none}.ob-menu{display:block}.ob-hizli{margin-left:auto}}
+@media (max-width:860px){.ob-ic{padding:0 20px}.ob-sira{gap:12px}}
+@media (max-width:480px){.ob-ad{display:none}}
+@media (max-width:360px){.ob-sira{gap:8px}.ob-ust .ob-marka{gap:8px;font-size:21px}.ob-marka img{width:32px;height:32px}.ob-ust .ob-hizli{padding:0 10px;font-size:14px}.ob-hizli img{display:none}}
+/* Telefona kurulan uygulamada (Play) yalnız marka kalır, siteye çıkış yok */
+@media (display-mode:standalone){.ob-nav,.ob-menu,.ob-hizli,.ob-alt{display:none!important}.ob-marka{pointer-events:none}}
+@media print{.ob-ust{position:static}.ob-nav,.ob-menu,.ob-hizli{display:none}}
