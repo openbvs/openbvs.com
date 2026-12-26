@@ -3,7 +3,7 @@ import pathlib, html, re
 e = html.escape
 UPDATED = "September 30, 2026"; VER = "v01"
 # Metni değişen sayfa kendi sürümünü ve tarihini alır; eski sürüm ARŞİV/yasal altında durur
-SURUM = {"privacy-policy": ("v02", "December 26, 2026")}
+SURUM = {"privacy-policy": ("v03", "December 26, 2026")}
 CO = "BVS Doctors Ltd"; CRN = "16987192"
 ADDR = "71-75 Shelton Street, London, WC2H 9JQ, United Kingdom"
 MAIL = "hello@openbvs.com"
@@ -15,7 +15,8 @@ PAGES = [
   ("Information We Collect",[
    f"We do not run accounts, sign-in, forms, analytics or advertising on this website. The only personal data we receive directly is what you choose to send us, such as your name, email address and the content of your message when you write to {MAIL}.",
    "Our hosting provider processes technical data needed to deliver the website and keep it secure, such as your IP address and request logs. The website's fonts are served from our own website, so loading a page does not contact Google Fonts.",
-   "This policy also covers BVS Talpa (talpa.openbvs.com). Talpa processes your PDF files in your browser; the files are not sent to us or to anyone else.",
+   "This policy also covers BVS Talpa (talpa.openbvs.com). Talpa processes your PDF files in your browser; the files, their names and their content are not sent to us or to anyone else.",
+   "To limit misuse, Talpa counts each run. We keep the hour, the number of PDFs, the mode chosen, the country and a temporary code. The code is made from your IP address with a random key that is deleted every week, after which it can no longer be linked to an address. We do not store the IP address itself. These records are deleted after 30 days. After 10 runs in a day, further runs from the same connection are paused until the next day.",
    "Please do not send health information or medical documents to this address."]),
   ("Lawful Basis and Use",[
    "We process this data on the basis of our legitimate interests in running and securing the website, and, when you write to us, to respond to your message at your request.",
