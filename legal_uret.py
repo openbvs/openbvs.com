@@ -2,6 +2,8 @@
 import pathlib, html, re
 e = html.escape
 UPDATED = "September 30, 2026"; VER = "v01"
+# Metni değişen sayfa kendi sürümünü ve tarihini alır; eski sürüm ARŞİV/yasal altında durur
+SURUM = {"privacy-policy": ("v02", "December 26, 2026")}
 CO = "BVS Doctors Ltd"; CRN = "16987192"
 ADDR = "71-75 Shelton Street, London, WC2H 9JQ, United Kingdom"
 MAIL = "hello@openbvs.com"
@@ -12,13 +14,14 @@ PAGES = [
    "This policy explains what personal data is handled when you visit this website or write to us, why, and what rights you have."]),
   ("Information We Collect",[
    f"We do not run accounts, sign-in, forms, analytics or advertising on this website. The only personal data we receive directly is what you choose to send us, such as your name, email address and the content of your message when you write to {MAIL}.",
-   "Our hosting provider processes technical data needed to deliver the website and keep it secure, such as your IP address and request logs. The website's fonts are currently loaded from Google Fonts, which receives your IP address when the page loads.",
+   "Our hosting provider processes technical data needed to deliver the website and keep it secure, such as your IP address and request logs. The website's fonts are served from our own website, so loading a page does not contact Google Fonts.",
+   "This policy also covers BVS Talpa (talpa.openbvs.com). Talpa processes your PDF files in your browser; the files are not sent to us or to anyone else.",
    "Please do not send health information or medical documents to this address."]),
   ("Lawful Basis and Use",[
    "We process this data on the basis of our legitimate interests in running and securing the website, and, when you write to us, to respond to your message at your request.",
    "We do not sell personal data and we do not use it for advertising or profiling."]),
   ("Sharing, Transfers, and Retention",[
-   "We share personal data only with the service providers needed to run the website and receive email: Cloudflare (hosting and email forwarding) and Google (the mailbox that receives forwarded email, and the fonts service mentioned above).",
+   "We share personal data only with the service providers needed to run the website and receive email: Cloudflare (hosting and email forwarding) and Google (the mailbox that receives forwarded email).",
    "Where this involves transfers outside the United Kingdom, we rely on the safeguards those providers offer. We keep emails only as long as needed to reply and for reasonable record-keeping."]),
   ("Security and Your Rights",[
    "We use proportionate technical and organisational measures to protect personal data against unauthorised access, loss or alteration.",
@@ -81,7 +84,7 @@ NAMES = {s:t for s,t,_ in PAGES}
 LINKS = [("privacy-policy","Privacy Policy"),("terms-of-service","Terms of Service"),("cookie-policy","Cookie Policy"),("data-protection-notice","Data Protection Notice"),("medical-disclaimer","Medical Disclaimer"),("contact-and-complaints","Contact and Complaints")]
 def foot_links(): return " ".join(f'<a href="/legal/{s}">{e(t)}</a>' for s,t in LINKS)
 
-src = pathlib.Path("sablon.html").read_text(encoding="utf-8")
+src = pathlib.Path("ek/yasal-sablon.html").read_text(encoding="utf-8")
 head_pre = src.split("<style>")[0]
 css = src.split("<style>")[1].split("</style>")[0]
 EXTRA = """
@@ -90,7 +93,7 @@ EXTRA = """
 .legal .meta{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--ink-3)}
 .legal .lead{font-size:18px;color:var(--ink-2);margin-top:14px}
 .toc{margin:32px 0 8px;padding:20px 24px;background:var(--paper-2);border-radius:10px}
-.toc b{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);font-weight:500}
+.toc b{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);font-weight:500}
 .toc ol{margin:10px 0 0;padding-left:20px}.toc a{display:inline-flex;align-items:center;min-height:44px}
 .legal section{padding-top:34px}.legal h2{font-size:26px;line-height:1.2;margin-bottom:10px}
 .legal h2 span{font-family:var(--mono);font-size:13px;color:var(--sea-ink);margin-right:10px;letter-spacing:.06em}
@@ -114,7 +117,7 @@ def head(title, desc, path):
     h = re.sub(r'<link rel="canonical"[^>]*>', f'<link rel="canonical" href="https://openbvs.com{path}">', h)
     return h
 TOP = '<header class="night"><div class="wrap"><div class="top"><a class="brand" href="/"><img src="/openbvs-sea.svg" alt="" width="38" height="38"><span><span class="o">open</span><b>bvs</b></span></a><a class="back" href="/" style="color:var(--on-night-2)">&larr; Back to Home</a></div></div></header>'
-FOOT = f'''<footer class="night foot-band"><div class="wrap"><div class="foot-in"><div><div class="sig" role="img" aria-label="openbvs, BVS Doctors London"><span class="so">open</span><b class="sb">bvs</b><span class="sr"></span><span class="sc">BVS Doctors London</span></div><a class="contact" href="mailto:{MAIL}">{MAIL}</a></div><p>Nothing here is medical advice. Clinical products live under their own brands, such as <a href="https://bvsdoctors.uk" rel="noopener">BVS Doctors</a>.</p></div>
+FOOT = f'''<footer class="night foot-band"><div class="wrap"><div class="foot-in"><div><div class="sig" role="img" aria-label="openbvs, BVS Doctors London"><span class="so">open</span><b class="sb">bvs</b><span class="sr"></span><span class="sc">BVS Doctors London</span></div><a class="contact" href="mailto:{MAIL}">{MAIL}</a></div><p>Nothing here is medical advice. Clinical products live under their own brands, such as <a href="https://bvsdoctors.uk" target="_blank" rel="noopener noreferrer">BVS Doctors</a>.</p></div>
 <nav class="flinks" aria-label="Legal">{foot_links()}</nav>
 <p class="coline">&copy; 2026 {CO}. openbvs is operated by {CO}, registered in England and Wales (Company No. {CRN}). Registered office: {ADDR}.</p></div></footer>'''
 JSFIT = """<script>
@@ -122,17 +125,16 @@ JSFIT = """<script>
 </script>"""
 out = pathlib.Path("public/legal"); out.mkdir(parents=True, exist_ok=True)
 for slug, title, secs in PAGES:
+    ver, tarih = SURUM.get(slug, (VER, UPDATED))
     toc = "".join(f'<li><a href="#s{i}">{e(h)}</a></li>' for i,(h,_) in enumerate(secs,1))
     body = "".join(f'<section id="s{i}"><h2><span>{i:02d}</span>{e(h)}</h2>' + "".join(f"<p>{e(p)}</p>" for p in ps) + "</section>" for i,(h,ps) in enumerate(secs,1))
     desc = f"{title} for openbvs.com, operated by {CO}."
     page = (head(title, desc, f"/legal/{slug}") + "<style>" + css + EXTRA + "</style>\n</head>\n<body>\n" + TOP +
-      f'<main class="legal"><div class="wrap"><span class="eyebrow">Legal</span><h1>{e(title)}</h1><div class="meta">{VER} &middot; Updated {UPDATED}</div><p class="lead">Official policy and legal information for {CO} services and website use.</p><nav class="toc" aria-label="On this page"><b>On this page</b><ol>{toc}</ol></nav>{body}</div></main>\n' + FOOT + "\n" + JSFIT + "\n</body>\n</html>\n")
+      f'<main class="legal"><div class="wrap"><span class="eyebrow">Legal</span><h1>{e(title)}</h1><div class="meta">{ver} &middot; Updated {tarih}</div><p class="lead">Official policy and legal information for {CO} services and website use.</p><nav class="toc" aria-label="On this page"><b>On this page</b><ol>{toc}</ol></nav>{body}</div></main>\n' + FOOT + "\n" + JSFIT + "\n</body>\n</html>\n")
     (out/f"{slug}.html").write_text(page, encoding="utf-8")
 items = "".join(f'<li><a href="/legal/{s}"><span>{e(t)}</span><span aria-hidden="true">&rarr;</span></a></li>' for s,t in LINKS)
 idx = (head("Legal", f"Legal pages for openbvs.com, operated by {CO}.", "/legal/") + "<style>" + css + EXTRA + "</style>\n</head>\n<body>\n" + TOP +
   f'<main class="legal"><div class="wrap"><span class="eyebrow">Legal</span><h1>Legal information</h1><p class="lead">Policies for openbvs.com, operated by {CO}.</p><ul class="legal-list">{items}</ul></div></main>\n' + FOOT + "\n" + JSFIT + "\n</body>\n</html>\n")
 (out/"index.html").write_text(idx, encoding="utf-8")
-# sitemap
-urls = ["/"] + ["/legal/"] + [f"/legal/{s}" for s,_ in LINKS]
-pathlib.Path("public/sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>https://openbvs.com{u}</loc></url>" for u in urls) + "</urlset>\n", encoding="utf-8")
-print("yasal sayfalar:", len(PAGES)+1, "| sitemap:", len(urls), "adres")
+# Site haritasını derleme-oncesi.mjs yazar.
+print("yasal sayfalar:", len(PAGES)+1)

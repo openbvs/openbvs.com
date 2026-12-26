@@ -10,8 +10,9 @@ const IKON: Record<string, React.ReactElement> = {
 };
 const ROZET: Record<string, string> = { web: 'web.svg', apple: 'app-store.svg', play: 'google-play.png', chrome: 'chrome-web-store.png', windows: 'windows.svg', github: 'github.svg' };
 
-/** Program kutusu. `ai` öne çıkan (yapay zekâ destekli) büyük kutu. Bağlantılar hep yeni sekmede açılır. `yeni` en üstteki kısa kutu (maddesiz). */
-export function Program({ p, ai = false, yeni = false }: { p: P; ai?: boolean; yeni?: boolean }) {
+/** Program kutusu. `ai` öne çıkan (yapay zekâ destekli) büyük kutu. Bağlantılar hep yeni sekmede açılır. `yeni` en üstteki kısa kutu (maddesiz). `sayfa` programın kendi sayfası: ad, sayfanın ana başlığı olur. */
+export function Program({ p, ai = false, yeni = false, sayfa = false }: { p: P; ai?: boolean; yeni?: boolean; sayfa?: boolean }) {
+  const Baslik = sayfa ? 'h1' : 'h3';
   const cls = ['prog', p.rozetler.length ? '' : 'soon', ai ? 'ai' : '', yeni ? 'yeni' : ''].filter(Boolean).join(' ');
   return (
     <article className={cls} id={`${yeni ? 'new' : 'p'}-${p.id}`}>
@@ -20,7 +21,7 @@ export function Program({ p, ai = false, yeni = false }: { p: P; ai?: boolean; y
         <div>
           {ai && <span className="ai-rozet">AI-supported</span>}
           {yeni && <span className="ai-rozet">New</span>}
-          <span className="kicker">{p.etiket}</span><h3>{p.ad}</h3>
+          <span className="kicker">{p.etiket}</span><Baslik>{p.ad}</Baslik>
         </div>
       </div>
       <p className="cumle">{p.cumle}</p>

@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev -p 8765",
-    "build": "node qr-uret.mjs && next build && cp ek/404.html out/404.html",
+    "build": "node derleme-oncesi.mjs && next build && cp ek/404.html out/404.html",
     "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
