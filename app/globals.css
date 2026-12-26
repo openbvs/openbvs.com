@@ -122,3 +122,11 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 @media (max-width:860px){.top{gap:12px}.top .hizli{order:0;margin-left:auto}}
 @media (min-width:861px) and (max-width:1020px){.top{gap:16px}.nav{gap:14px;font-size:14px}.nav a{white-space:nowrap}}
 @media (max-width:360px){.top{gap:8px}.top .brand{gap:8px;font-size:21px}.top .brand img{width:32px;height:32px}.top .hizli{padding:0 10px;font-size:14px}.top .hizli img{display:none}}
+
+/* QR ve Paylaş (kartın alt satırı) · /get/<id> sayfası */
+.paylas{display:flex;align-items:center;gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.paylas>button{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink-2);font:500 14px var(--sans);cursor:pointer}.paylas>button:hover{color:var(--sea-ink);border-color:var(--sea-ink)}.paylas>button svg{width:18px;height:18px;flex:none}
+.paylas-not{font-size:13px;color:var(--sea-ink);min-width:0;overflow-wrap:anywhere}
+.qr-kutu{border:0;padding:0;border-radius:20px;background:#fff;color:var(--ink);cursor:pointer;max-width:calc(100vw - 32px)}.qr-kutu::backdrop{background:rgba(10,15,29,.72)}
+.qr-ic{display:flex;flex-direction:column;align-items:center;gap:12px;padding:24px 28px;text-align:center}.qr-ic h3{font-size:24px}.qr-ic img{width:min(260px,70vw);height:auto;display:block}.qr-ic p{font-size:15px;color:var(--ink-2);max-width:260px}.qr-ic .btn{border:0;font:inherit;cursor:pointer}
+.al{min-height:70vh;padding:40px 0}.al .prog{max-width:460px;margin:0 auto}
