@@ -114,3 +114,11 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 .rozet-img img{height:40px}
 .rozet-ikon{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex:none;color:var(--ink-2);border-radius:8px}.rozet-ikon svg{width:28px;height:28px}.rozet-ikon:hover{color:var(--sea-ink)}.rozet-ikon:focus-visible{outline:3px solid var(--sea-ink);outline-offset:2px}
 @media (max-width:360px){.prog .rozetler{flex-wrap:wrap}}
+
+/* En üstteki yeniler ve hızlı BVS Pass düğmesi */
+.yeni-sec{padding:48px 0 56px}
+.top .hizli{order:3;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px 0 10px;border:1px solid var(--night-line);border-radius:999px;font-size:15px;white-space:nowrap;flex:none}.top .hizli:hover{background:var(--night-2);text-decoration:none}.top .hizli img{border-radius:6px;display:block}
+.top .nav{margin-left:auto}
+@media (max-width:860px){.top{gap:12px}.top .hizli{order:0;margin-left:auto}}
+@media (min-width:861px) and (max-width:1020px){.top{gap:16px}.nav{gap:14px;font-size:14px}.nav a{white-space:nowrap}}
+@media (max-width:360px){.top{gap:8px}.top .brand{gap:8px;font-size:21px}.top .brand img{width:32px;height:32px}.top .hizli{padding:0 10px;font-size:14px}.top .hizli img{display:none}}

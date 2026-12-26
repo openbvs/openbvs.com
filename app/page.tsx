@@ -14,6 +14,9 @@ const hukuk = [
   ['data-protection-notice', 'Data Protection Notice'], ['medical-disclaimer', 'Medical Disclaimer'], ['contact-and-complaints', 'Contact and Complaints'],
 ] as const;
 
+/** En üstteki "New" kutuları; sıra burada belirlenir, metin ve bağlantılar veri.programlar'dan gelir. */
+const yeniler = ['talpa', 'prompter', 'skystrike'].flatMap((id) => veri.programlar.filter((p) => p.id === id));
+
 export default function Home() {
   return (
     <>
@@ -41,6 +44,14 @@ export default function Home() {
         </div>
       </header>
       <main>
+        <section className="section yeni-sec" id="new">
+          <div className="wrap">
+            <span className="eyebrow">New</span>
+            <h2 className="h2">Just released.</h2>
+            <div className="progs">{yeniler.map((p) => <Program key={p.id} p={p} yeni />)}</div>
+          </div>
+        </section>
+
         <section className="section band" id="apps">
           <div className="wrap">
             <span className="eyebrow">Programs</span>
