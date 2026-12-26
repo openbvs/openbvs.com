@@ -54,7 +54,7 @@ export const veri = {
      "ad": "BVS Talpa",
      "metin": "Clean PDFs before you share them. Remove file details, or hide author names and institutions for blind peer review. Files stay on your device.",
      "durum": "live",
-     "href": "https://talpa.openbvs.com",
+     "href": "https://app.openbvs.com/bvs-talpa/",
      "etiket": "Open →",
      "ikon": "talpa",
      "magaza": null
@@ -308,9 +308,9 @@ export const veri = {
    "alt": "Desktop programs.",
    "kartlar": [
     {
-     "kicker": "Imaging · Windows",
+     "kicker": "Imaging · Mac",
      "ad": "SpineYOYO Viewer",
-     "metin": "The same DICOM viewer as a Windows 10 and 11 program, for computers without internet.",
+     "metin": "The same DICOM viewer as a Mac program. The Windows version is coming soon.",
      "durum": "live",
      "href": "https://spineyoyo.com/en/viewer/",
      "etiket": "Download →",
@@ -609,7 +609,7 @@ export const veri = {
    "rozetler": [
     {
      "tur": "web",
-     "url": "https://talpa.openbvs.com"
+     "url": "https://app.openbvs.com/bvs-talpa/"
     }
    ],
    "yakinda": null
@@ -841,7 +841,7 @@ export const veri = {
   "apple": "App Store",
   "play": "Google Play",
   "chrome": "Chrome Web Store",
-  "windows": "Download for Windows",
+  "windows": "Download page",
   "github": "Code on GitHub"
  },
  "onecikan": [

@@ -1,6 +1,7 @@
 'use client';
 import { useState } from 'react';
 import { veri } from '@/lib/veri';
+import { adSayfa } from '@/lib/program';
 import { Chip } from './Chip';
 
 const suzgecler = [['all', 'All'], ['live', 'Live'], ['build', 'Building'], ['seed', 'Seed']] as const;
@@ -19,7 +20,7 @@ export default function Liste() {
       <ul className="list" id="list">
         {veri.satirlar.map((r) => (
           <li key={r.no} data-s={r.durum} hidden={!(f === 'all' || r.durum === f)}>
-            <span className="n">{r.no}</span><b>{r.ad}</b><span className="d">{r.metin}</span><Chip durum={r.durum} />
+            <span className="n">{r.no}</span><b>{adSayfa(r.ad) ? <a href={adSayfa(r.ad)}>{r.ad}</a> : r.ad}</b><span className="d">{r.metin}</span><Chip durum={r.durum} />
           </li>
         ))}
       </ul>

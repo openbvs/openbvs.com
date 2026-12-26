@@ -18,6 +18,6 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   if (eksik.length) { console.error(`Paylaşım görseli yok: ${eksik.join(', ')} → node og-uret.mjs <playwright-core kurulu klasör>`); process.exit(1); }
 
   const yasal = fs.readdirSync('public/legal').filter((f) => f.endsWith('.html') && f !== 'index.html').map((f) => `/legal/${f.slice(0, -5)}`).sort();
-  const adres = ['/', ...paylasilan.map((p) => `/get/${p.id}`), '/legal/', ...yasal];
+  const adres = ['/', ...[...veri.onecikan, ...veri.programlar].map((p) => `/programs/${p.id}`), '/legal/', ...yasal];
   fs.writeFileSync('public/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${adres.map((a) => `<url><loc>https://openbvs.com${a}</loc></url>`).join('')}</urlset>\n`);
 }
