@@ -50,6 +50,16 @@ export const veri = {
      "magaza": null
     },
     {
+     "kicker": "Documents",
+     "ad": "BVS Talpa",
+     "metin": "Clean PDFs before you share them. Remove file details, or hide author names and institutions for blind peer review. Files stay on your device.",
+     "durum": "live",
+     "href": "https://talpa.openbvs.com",
+     "etiket": "Open →",
+     "ikon": "talpa",
+     "magaza": null
+    },
+    {
      "kicker": "Game",
      "ad": "BVS Sky River Game",
      "metin": "A retro river flight game: fly up the river, refuel, dodge. Made for the phone and works offline.",
@@ -421,9 +431,20 @@ export const veri = {
    "ad": "SpineYOYO ZIMM",
    "metin": "Spine measurement from a pasted PACS screen",
    "durum": "build"
+  },
+  {
+   "no": "P-023",
+   "ad": "BVS Talpa",
+   "metin": "Clean and blind PDFs, in the browser",
+   "durum": "live"
   }
  ],
  "gunluk": [
+  {
+   "tarih": "26 DEC 2026",
+   "baslik": "BVS Talpa: clean and blind PDFs",
+   "metin": "Named after the mole. Basic removes file details; Pro also hides author names, institutions and journal marks for peer review. It runs in the browser, so files are never uploaded. Check the result before you share it."
+  },
   {
    "tarih": "22 DEC 2026",
    "baslik": "SpineYOYO Viewer is open source",
@@ -522,6 +543,27 @@ export const veri = {
     {
      "tur": "play",
      "url": "https://play.google.com/store/apps/details?id=com.bvsmedya.pass"
+    }
+   ],
+   "yakinda": null
+  },
+  {
+   "id": "talpa",
+   "ikon": "talpa",
+   "ad": "BVS Talpa",
+   "etiket": "Documents",
+   "cumle": "Clean a PDF before you share it, or make it blind for peer review.",
+   "maddeler": [
+    "Basic removes file details: author field, software, dates and file name. Pages stay as they are.",
+    "Pro also hides author names, institutions and journal marks on the pages.",
+    "Every file comes back under a random number, all in one ZIP.",
+    "Files are processed in your browser and never uploaded.",
+    "Automatic removal can miss a name. Look through the result before you send it."
+   ],
+   "rozetler": [
+    {
+     "tur": "web",
+     "url": "https://talpa.openbvs.com"
     }
    ],
    "yakinda": null
