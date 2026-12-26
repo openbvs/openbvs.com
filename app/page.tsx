@@ -20,12 +20,16 @@ const yeniler = ['talpa', 'prompter', 'skystrike'].flatMap((id) => veri.programl
 export default function Home() {
   return (
     <>
-      <header className="night" id="top">
+      <header className="night ust">
         <div className="wrap">
           <div className="top">
             <a className="brand" href="#top"><img src="/openbvs-sea.svg" alt="" width={38} height={38} /><span><span className="o">open</span><b>bvs</b></span></a>
             <Menu />
           </div>
+        </div>
+      </header>
+      <section className="night" id="top" aria-label="Intro">
+        <div className="wrap">
           <div className="hero"><div className="hero-in"><div>
             <span className="eyebrow">openbvs · programs from BVS</span>
             <h1 className="display">The programs we build.</h1>
@@ -42,7 +46,7 @@ export default function Home() {
             <a href="#chrome"><img src="/badges/chrome-web-store.png" alt="Available in the Chrome Web Store" width={206} height={58} /></a>
           </div></div></div>
         </div>
-      </header>
+      </section>
       <main>
         <section className="section yeni-sec" id="new">
           <div className="wrap">

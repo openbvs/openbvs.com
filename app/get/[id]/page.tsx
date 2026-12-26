@@ -24,7 +24,7 @@ export default async function Al({ params }: S) {
   const p = await bul(params);
   return (
     <>
-      <header className="night">
+      <header className="night ust">
         <div className="wrap"><div className="top"><a className="brand" href="/"><img src="/openbvs-sea.svg" alt="" width={38} height={38} /><span><span className="o">open</span><b>bvs</b></span></a><a className="hizli" href="/">All programs</a></div></div>
       </header>
       <main className="section band al"><div className="wrap"><Program p={p} sayfa /></div></main>

@@ -139,3 +139,9 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spa
 .knav a,.card .foot a{min-height:44px;display:inline-flex;align-items:center}
 .prog .rozetler{flex-wrap:wrap}.card .foot a{min-width:44px}
 main a[href^="https://github.com/openbvs/"]:not([class]){display:inline-flex;align-items:center;min-height:44px}
+
+/* Üst menü sabit: kaydırınca yerinde kalır; bölüm başlıkları altında kalmasın diye 84 px pay */
+html{scroll-padding-top:84px}
+.ust{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--night-line)}
+@media (max-width:860px){.nav{max-height:calc(100dvh - 73px);overflow-y:auto;overscroll-behavior:contain}}
+@media print{.ust{position:static}}
