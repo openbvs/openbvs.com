@@ -65,8 +65,18 @@ export const veri = {
      "metin": "A retro river flight game: fly up the river, refuel, dodge. Made for the phone and works offline.",
      "durum": "live",
      "href": "https://app.openbvs.com/bvs-sky-river/",
-     "etiket": "Open →",
+     "etiket": "Play →",
      "ikon": "skyriver",
+     "magaza": null
+    },
+    {
+     "kicker": "Game",
+     "ad": "BVS Sky Strike",
+     "metin": "A retro plane shooter: clear the sky, collect medals, power up your guns. Drag with a finger or tilt the phone.",
+     "durum": "live",
+     "href": "https://app.openbvs.com/bvs-sky-strike/",
+     "etiket": "Play →",
+     "ikon": "skystrike",
      "magaza": null
     },
     {
@@ -93,9 +103,9 @@ export const veri = {
      "kicker": "Training",
      "ad": "SpineAim",
      "metin": "A C1 screw placement simulator on a 3D vertebra, graded against the reference technique.",
-     "durum": "live",
-     "href": "https://spinecos.com/spineaim/index.html?lang=en",
-     "etiket": "Open →",
+     "durum": "build",
+     "href": "#programs",
+     "etiket": "Coming soon",
      "ikon": "spineaim",
      "magaza": null
     }
@@ -154,6 +164,26 @@ export const veri = {
      "href": "https://apps.apple.com/app/id6825669476",
      "etiket": "App Store →",
      "ikon": "skyriver",
+     "magaza": null
+    },
+    {
+     "kicker": "Game",
+     "ad": "BVS Sky Strike",
+     "metin": "A retro plane shooter: clear the sky, collect medals, power up your guns. Drag with a finger or tilt the phone.",
+     "durum": "live",
+     "href": "https://apps.apple.com/app/id6845888388",
+     "etiket": "App Store →",
+     "ikon": "skystrike",
+     "magaza": null
+    },
+    {
+     "kicker": "Video",
+     "ad": "BVS Prompter",
+     "metin": "A camera teleprompter that follows your voice. Read your script while you record.",
+     "durum": "live",
+     "href": "https://apps.apple.com/app/id6845940107",
+     "etiket": "App Store →",
+     "ikon": "prompter",
      "magaza": null
     }
    ]
@@ -221,6 +251,16 @@ export const veri = {
      "href": "https://play.google.com/store/apps/details?id=com.bvsmedya.skyriver",
      "etiket": "Google Play →",
      "ikon": "skyriver",
+     "magaza": null
+    },
+    {
+     "kicker": "Game",
+     "ad": "BVS Sky Strike",
+     "metin": "A retro plane shooter: clear the sky, collect medals, power up your guns. Drag with a finger or tilt the phone.",
+     "durum": "live",
+     "href": "https://play.google.com/store/apps/details?id=com.bvsmedya.skystrike",
+     "etiket": "Google Play →",
+     "ikon": "skystrike",
      "magaza": null
     }
    ]
@@ -418,13 +458,13 @@ export const veri = {
    "no": "P-020",
    "ad": "BVS Prompter",
    "metin": "A camera teleprompter that follows your voice",
-   "durum": "build"
+   "durum": "live"
   },
   {
    "no": "P-021",
    "ad": "SpineAim",
    "metin": "C1 screw placement simulator on a 3D vertebra",
-   "durum": "live"
+   "durum": "build"
   },
   {
    "no": "P-022",
@@ -436,6 +476,12 @@ export const veri = {
    "no": "P-023",
    "ad": "BVS Talpa",
    "metin": "Clean and blind PDFs, in the browser",
+   "durum": "live"
+  },
+  {
+   "no": "P-024",
+   "ad": "BVS Sky Strike",
+   "metin": "A retro plane shooter",
    "durum": "live"
   }
  ],
@@ -675,6 +721,33 @@ export const veri = {
    "yakinda": null
   },
   {
+   "id": "skystrike",
+   "ikon": "skystrike",
+   "ad": "BVS Sky Strike",
+   "etiket": "Retro game",
+   "cumle": "A retro plane shooter. Clear the sky, collect medals, power up.",
+   "maddeler": [
+    "Five levels of firepower, plus bombs, nitro and a shield.",
+    "Drag with a finger or tilt the phone; tilting doubles the score.",
+    "In the browser, on iPhone and on Android."
+   ],
+   "rozetler": [
+    {
+     "tur": "web",
+     "url": "https://app.openbvs.com/bvs-sky-strike/"
+    },
+    {
+     "tur": "apple",
+     "url": "https://apps.apple.com/app/id6845888388"
+    },
+    {
+     "tur": "play",
+     "url": "https://play.google.com/store/apps/details?id=com.bvsmedya.skystrike"
+    }
+   ],
+   "yakinda": null
+  },
+  {
    "id": "octa",
    "ikon": "octa",
    "ad": "BVS Octa",
@@ -746,8 +819,13 @@ export const veri = {
     "The text moves as you speak: speech tracking runs on the device.",
     "Made for doctors, teachers and anyone who talks to a camera."
    ],
-   "rozetler": [],
-   "yakinda": "In development"
+   "rozetler": [
+    {
+     "tur": "apple",
+     "url": "https://apps.apple.com/app/id6845940107"
+    }
+   ],
+   "yakinda": null
   }
  ],
  "svg": {
@@ -777,16 +855,11 @@ export const veri = {
     "Place a C1 lateral mass screw on the 3D vertebra, from any angle.",
     "Your screw is graded against the reference technique: Hu grade and Gertzbein-Robbins class.",
     "Shows the safety margin to the vertebral artery, in millimetres.",
-    "Runs in the browser, free, no sign-up. For training, not for planning a real operation."
+    "For training, not for planning a real operation."
    ],
-   "durum": "live",
-   "rozetler": [
-    {
-     "tur": "web",
-     "url": "https://spinecos.com/spineaim/index.html?lang=en"
-    }
-   ],
-   "yakinda": null
+   "durum": "build",
+   "rozetler": [],
+   "yakinda": "Coming soon"
   },
   {
    "id": "viewer",
